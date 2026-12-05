@@ -1,0 +1,138 @@
+{
+ "name": "natalst",
+ "main": "montagem_natal_st.mov",
+ "fps": "30000/1001",
+ "sharpen": 0.25,
+ "shots": [
+  [
+   2.813,
+   1.08,
+   "soft"
+  ],
+  [
+   5.816,
+   1.0,
+   "soft"
+  ],
+  [
+   8.518,
+   1.08,
+   "flash"
+  ],
+  [
+   12.022,
+   1.0,
+   "soft"
+  ],
+  [
+   14.524,
+   1.08,
+   "flash"
+  ],
+  [
+   17.427,
+   1.0,
+   "soft"
+  ],
+  [
+   20.43,
+   1.08,
+   "soft"
+  ],
+  [
+   23.934,
+   1.0,
+   "soft"
+  ],
+  [
+   27.037,
+   1.08,
+   "soft"
+  ]
+ ],
+ "titles": [
+  {
+   "ready": true,
+   "dark": true,
+   "to": 2.6528,
+   "cy": 1330,
+   "lines": [
+    [
+     "m",
+     "Natal Solidário no"
+    ],
+    [
+     "o",
+     "Jardim"
+    ],
+    [
+     "o",
+     "Ganhembu"
+    ]
+   ]
+  },
+  {
+   "from": 3.0028,
+   "to": 5.7058,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "extremo sul"
+    ],
+    [
+     "g",
+     "de São Paulo"
+    ]
+   ]
+  },
+  {
+   "from": 8.708499999999999,
+   "to": 11.912,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "Papai Noel"
+    ],
+    [
+     "g",
+     "e presentes"
+    ]
+   ]
+  },
+  {
+   "from": 14.7145,
+   "to": 18.9174,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "entrega"
+    ],
+    [
+     "g",
+     "dos presentes"
+    ]
+   ]
+  },
+  {
+   "from": 27.227,
+   "to": 30.73,
+   "cy": 1380,
+   "lines": [
+    [
+     "m",
+     "parceiros de quem"
+    ],
+    [
+     "o",
+     "faz o bem"
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "lufs": -16
+ }
+}

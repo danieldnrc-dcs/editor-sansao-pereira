@@ -21,3 +21,7 @@
 # Final da Copa, feed (v1)
 
 - `feed.py` monta `montagem_feed.mov` (falas com som, demais clipes mudos), as coberturas e as legendas, e grava `projeto_feed.json`.
+
+# Natal Solidário, Jardim Ganhembu (stories v1)
+
+- `natal_st.py` monta a sequência (tudo mudo) e grava `projeto_natal_st.json`. Primeira leva: IMG_5105–5120.
