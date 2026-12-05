@@ -11,3 +11,4 @@
 # Final da Copa do Piscinão Ninica, stories (05/12/2026)
 
 - `sel_fn.txt` e `projeto_fn.json`. "FOTO" = foto IMG_5054 (2,8 s, sem som). Gravado no mesmo ponto do clube da Vila Curuça.
+- v2: `sel_fn2.txt` e `projeto_fn2.json`, com clipes do Drive (IMG_5045 virada 180°, IMG_5080 girada 90°). Legendas das falas em `titles`.
