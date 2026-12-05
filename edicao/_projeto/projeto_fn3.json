@@ -1,0 +1,231 @@
+{
+ "name": "final3",
+ "main": "montagem_fn3.mov",
+ "fps": "30000/1001",
+ "sharpen": 0.25,
+ "titles": [
+  {
+   "ready": true,
+   "dark": true,
+   "to": 2.45,
+   "cy": 1330,
+   "lines": [
+    [
+     "m",
+     "final da Copa do"
+    ],
+    [
+     "o",
+     "Piscinão"
+    ],
+    [
+     "o",
+     "Ninica"
+    ]
+   ]
+  },
+  {
+   "from": 15.4,
+   "to": 17.3,
+   "cy": 1400,
+   "lines": [
+    [
+     "s",
+     "é um vereador que está"
+    ],
+    [
+     "g",
+     "junto com a gente"
+    ]
+   ],
+   "step": 0.1
+  },
+  {
+   "from": 17.35,
+   "to": 19.2,
+   "cy": 1400,
+   "lines": [
+    [
+     "s",
+     "junto com"
+    ],
+    [
+     "g",
+     "a comunidade"
+    ]
+   ],
+   "step": 0.1
+  },
+  {
+   "from": 19.25,
+   "to": 22.2,
+   "cy": 1400,
+   "lines": [
+    [
+     "s",
+     "ajudando a ONG"
+    ],
+    [
+     "g",
+     "e o piscinão"
+    ]
+   ],
+   "step": 0.1
+  },
+  {
+   "from": 22.25,
+   "to": 24.35,
+   "cy": 1400,
+   "lines": [
+    [
+     "s",
+     "ajudando"
+    ],
+    [
+     "g",
+     "a comunidade"
+    ]
+   ],
+   "step": 0.1
+  },
+  {
+   "from": 24.7,
+   "to": 28.3,
+   "cy": 1400,
+   "lines": [
+    [
+     "s",
+     "entrega"
+    ],
+    [
+     "g",
+     "dos troféus"
+    ]
+   ],
+   "step": 0.1
+  },
+  {
+   "from": 34.3,
+   "to": 36.6,
+   "cy": 1400,
+   "lines": [
+    [
+     "s",
+     "Deus ilumine e abençoe"
+    ],
+    [
+     "g",
+     "a todos vocês"
+    ]
+   ],
+   "step": 0.1
+  },
+  {
+   "from": 36.65,
+   "to": 38.9,
+   "cy": 1400,
+   "lines": [
+    [
+     "s",
+     "quero parabenizar"
+    ],
+    [
+     "g",
+     "o Fluminense"
+    ]
+   ],
+   "step": 0.1
+  },
+  {
+   "from": 38.95,
+   "to": 41.85,
+   "cy": 1400,
+   "lines": [
+    [
+     "s",
+     "o campeão Fluminense"
+    ],
+    [
+     "g",
+     "em primeiro lugar"
+    ]
+   ],
+   "step": 0.1
+  },
+  {
+   "from": 51.65,
+   "to": 56.1,
+   "cy": 1380,
+   "lines": [
+    [
+     "m",
+     "parabéns a todos os"
+    ],
+    [
+     "o",
+     "atletas"
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  [
+   2.613,
+   1.08,
+   "soft"
+  ],
+  [
+   5.215,
+   1.0,
+   "flash"
+  ],
+  [
+   9.219,
+   1.08,
+   "soft"
+  ],
+  [
+   12.222,
+   1.0,
+   "soft"
+  ],
+  [
+   15.225,
+   1.08,
+   "soft"
+  ],
+  [
+   24.535,
+   1.0,
+   "soft"
+  ],
+  [
+   28.539,
+   1.08,
+   "soft"
+  ],
+  [
+   34.244,
+   1.0,
+   "soft"
+  ],
+  [
+   42.052,
+   1.08,
+   "flash"
+  ],
+  [
+   46.056,
+   1.0,
+   "flash"
+  ],
+  [
+   51.461,
+   1.08,
+   "soft"
+  ]
+ ],
+ "audio": {
+  "lufs": -16
+ }
+}
