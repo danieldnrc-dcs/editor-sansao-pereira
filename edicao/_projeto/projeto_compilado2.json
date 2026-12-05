@@ -1,0 +1,441 @@
+{
+ "name": "compilado2",
+ "main": "montagem_comp.mov",
+ "fps": "30000/1001",
+ "sharpen": 0.25,
+ "broll": [
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/edicao/mapa3d_azul.mov",
+   "ss": 0,
+   "at": 0.0,
+   "dur": 7.95
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/398bc5e5-IMG_5121.mov",
+   "ss": 0.5,
+   "at": 55.17,
+   "dur": 2.7
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/7b4ed8a2-IMG_5127.mov",
+   "ss": 0.8,
+   "at": 57.87,
+   "dur": 2.9
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/2e4df7b1-IMG_5119.mov",
+   "ss": 2.0,
+   "at": 60.77,
+   "dur": 3.2
+  }
+ ],
+ "shots": [
+  [
+   13.09,
+   1.08,
+   "flash"
+  ],
+  [
+   15.592,
+   1.0,
+   "soft"
+  ],
+  [
+   18.095,
+   1.08,
+   "soft"
+  ],
+  [
+   20.697,
+   1.0,
+   "flash"
+  ],
+  [
+   23.901,
+   1.08,
+   "flash"
+  ],
+  [
+   26.303,
+   1.0,
+   "soft"
+  ],
+  [
+   29.306,
+   1.08,
+   "soft"
+  ],
+  [
+   34.211,
+   1.0,
+   "soft"
+  ],
+  [
+   38.015,
+   1.08,
+   "flash"
+  ],
+  [
+   41.718,
+   1.0,
+   "soft"
+  ],
+  [
+   44.221,
+   1.08,
+   "flash"
+  ],
+  [
+   47.024,
+   1.0,
+   "soft"
+  ],
+  [
+   50.527,
+   1.08,
+   "soft"
+  ],
+  [
+   53.43,
+   1.0,
+   "flash"
+  ]
+ ],
+ "titles": [
+  {
+   "from": 0.15,
+   "to": 1.85,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "do extremo leste"
+    ],
+    [
+     "g",
+     "ao extremo sul"
+    ]
+   ]
+  },
+  {
+   "from": 1.9,
+   "to": 5.0,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "saímos de casa"
+    ],
+    [
+     "g",
+     "às 6 horas da manhã"
+    ]
+   ]
+  },
+  {
+   "from": 5.25,
+   "to": 7.9,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "agora, por volta"
+    ],
+    [
+     "g",
+     "das 17 horas"
+    ]
+   ]
+  },
+  {
+   "from": 8.25,
+   "to": 10.9,
+   "cy": 1115,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "ainda estamos aqui no"
+    ],
+    [
+     "g",
+     "extremo sul, ouvindo as pessoas"
+    ]
+   ]
+  },
+  {
+   "from": 11.3,
+   "to": 13.0,
+   "cy": 1064,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "já participamos de"
+    ],
+    [
+     "g",
+     "diversos eventos"
+    ]
+   ]
+  },
+  {
+   "from": 30.096,
+   "to": 31.796,
+   "cy": 1130,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "esporte"
+    ],
+    [
+     "g",
+     "é saúde"
+    ]
+   ]
+  },
+  {
+   "from": 31.846,
+   "to": 34.146,
+   "cy": 1130,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "esporte é isso aí"
+    ],
+    [
+     "g",
+     "é para nós mesmos"
+    ]
+   ]
+  },
+  {
+   "from": 53.57,
+   "to": 55.07,
+   "cy": 1066,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "é nisso que"
+    ],
+    [
+     "g",
+     "nós acreditamos"
+    ]
+   ]
+  },
+  {
+   "from": 55.42,
+   "to": 57.82,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "estar perto das pessoas"
+    ],
+    [
+     "g",
+     "da comunidade, da periferia"
+    ]
+   ]
+  },
+  {
+   "from": 57.97,
+   "to": 60.62,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "conversando, ouvindo"
+    ],
+    [
+     "g",
+     "os problemas, ajudando"
+    ]
+   ]
+  },
+  {
+   "from": 60.92,
+   "to": 63.87,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "naquilo que está dentro das"
+    ],
+    [
+     "g",
+     "nossas possibilidades"
+    ]
+   ]
+  },
+  {
+   "from": 64.37,
+   "to": 66.07,
+   "cy": 1055,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "então, conte"
+    ],
+    [
+     "g",
+     "conosco sempre"
+    ]
+   ]
+  },
+  {
+   "from": 66.37,
+   "to": 68.87,
+   "cy": 1048,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "esse vereador amigo"
+    ],
+    [
+     "g",
+     "Sansão Pereira. Forte abraço!"
+    ]
+   ]
+  },
+  {
+   "from": 13.28,
+   "to": 15.43,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "de manhã no"
+    ],
+    [
+     "g",
+     "Itaim Paulista"
+    ]
+   ]
+  },
+  {
+   "from": 15.78,
+   "to": 20.54,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "Vila Curuça e"
+    ],
+    [
+     "g",
+     "Jardim das Oliveiras"
+    ]
+   ]
+  },
+  {
+   "from": 20.89,
+   "to": 23.74,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "visita ao"
+    ],
+    [
+     "g",
+     "telecentro"
+    ]
+   ]
+  },
+  {
+   "from": 24.09,
+   "to": 29.15,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "final da Copa do"
+    ],
+    [
+     "g",
+     "Piscinão Ninica"
+    ]
+   ]
+  },
+  {
+   "from": 38.2,
+   "to": 44.06,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "cultura e esporte"
+    ],
+    [
+     "g",
+     "no bairro"
+    ],
+    [
+     "x",
+     "Instituto Iasme · Associação Esportiva Mascote"
+    ]
+   ]
+  },
+  {
+   "from": 44.41,
+   "to": 46.86,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "à tarde, Natal Solidário no"
+    ],
+    [
+     "g",
+     "Jardim Ganhembu"
+    ]
+   ]
+  },
+  {
+   "from": 47.21,
+   "to": 50.37,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "e a visita do"
+    ],
+    [
+     "g",
+     "Papai Noel"
+    ]
+   ]
+  },
+  {
+   "from": 50.72,
+   "to": 53.27,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "presentes"
+    ],
+    [
+     "g",
+     "para as crianças"
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "lufs": -15
+ }
+}

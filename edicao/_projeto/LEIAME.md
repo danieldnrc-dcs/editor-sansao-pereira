@@ -30,3 +30,4 @@
 
 - `mapa3d.py` desenha o mapa 3D (distritos de SP do repositório codigourbano/distritos-sp; carrinho com o rosto do vereador: Itaim Paulista → São Miguel → Jd. Ganhembu, ponto aproximado). `sfx.py` sintetiza os efeitos (motor, buzina, whoosh, pop, ding), mixados só no trecho do mapa e abaixados quando ele fala.
 - `compilado.py` monta a sequência (fala do 5142 conduzindo, dia em ordem cronológica no meio), põe a legenda logo abaixo do pescoço quando ele aparece (rosto detectado; 5072 fixo em 1130) e grava `projeto_compilado.json`.
+- v2: fundo do mapa em azul-escuro com degradê e malha quadriculada sutil (`mapa3d.py` gera `mapa3d_azul.mov`; `projeto_compilado2.json`).

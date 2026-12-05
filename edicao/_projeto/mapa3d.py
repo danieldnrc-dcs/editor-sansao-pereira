@@ -56,7 +56,7 @@ def clip(Q):
         if ia: out.append(a)
         if ia!=ib: u=(NEAR-a[2])/(b[2]-a[2]); out.append(a+(b-a)*u)
     return np.array(out)
-BG0=np.array([6,10,8]); BG1=np.array([12,20,15])
+BG0=np.array([6,14,36]); BG1=np.array([14,30,66])
 def fogc(col,z,far=60000): k=min(max((z-3000)/far,0),0.85); return tuple(int(c*(1-k)+b*k) for c,b in zip(col,BG1))
 def font(sz,w='Bold'):
     f=ImageFont.truetype(FONT,sz)
@@ -96,13 +96,23 @@ for fr in range(N):
     if ONLY and fr not in ONLY: continue
     t=fr*1001/30000; cm=setup(t)
     im=bgimg.copy(); d=ImageDraw.Draw(im,'RGBA')
+    # malha quadriculada no chao
+    gl=Image.new('RGBA',im.size,(0,0,0,0)); dg=ImageDraw.Draw(gl)
+    for k in range(-30,31):
+        for a,b in ((np.array([k*1500,-45000,0.]),np.array([k*1500,45000,0.])),(np.array([-45000,k*1500,0.]),np.array([45000,k*1500,0.]))):
+            qa,qb=tocam(np.array([a,b]),cm)
+            if qa[2]<NEAR and qb[2]<NEAR: continue
+            if qa[2]<NEAR: qa=qa+(qb-qa)*(NEAR-qa[2])/(qb[2]-qa[2])
+            if qb[2]<NEAR: qb=qb+(qa-qb)*(NEAR-qb[2])/(qa[2]-qb[2])
+            sa,sb=proj(np.array([qa,qb])); dg.line([tuple(sa),tuple(sb)],fill=(90,130,200,38),width=2*SS)
+    im.paste(gl.convert('RGB'),(0,0),gl)
     # chao
     for name,ps in DIST.items():
         for P in ps:
             Q=clip(tocam(P,cm))
             if len(Q)<3: continue
             z=Q[:,2].mean(); S=[tuple(v) for v in proj(Q)]
-            d.polygon(S,fill=fogc((26,38,31),z),outline=fogc((58,76,64),z),width=2*SS)
+            d.polygon(S,fill=fogc((26,46,88),z),outline=fogc((66,96,146),z),width=2*SS)
     # rota no chao
     dd=dist_at(t); pos,idx=at(dd)
     rp=np.vstack([path[:idx],pos[None]]); rp=rp+np.array([0,0,5])
