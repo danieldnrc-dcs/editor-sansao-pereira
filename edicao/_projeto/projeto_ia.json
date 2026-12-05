@@ -1,0 +1,142 @@
+{
+ "name": "iasme",
+ "main": "montagem_ia.mov",
+ "fps": "30000/1001",
+ "sharpen": 0.25,
+ "shots": [
+  [
+   2.512,
+   1.08,
+   "soft"
+  ],
+  [
+   4.414,
+   1.0,
+   "flash"
+  ],
+  [
+   8.118,
+   1.08,
+   "soft"
+  ],
+  [
+   10.921,
+   1.0,
+   "soft"
+  ],
+  [
+   15.025,
+   1.08,
+   "flash"
+  ],
+  [
+   17.628,
+   1.0,
+   "soft"
+  ],
+  [
+   19.73,
+   1.08,
+   "soft"
+  ],
+  [
+   23.066,
+   1.0,
+   "soft"
+  ],
+  [
+   25.869,
+   1.08,
+   "soft"
+  ]
+ ],
+ "titles": [
+  {
+   "ready": true,
+   "dark": true,
+   "to": 2.35,
+   "cy": 1330,
+   "lines": [
+    [
+     "m",
+     "projeto de"
+    ],
+    [
+     "o",
+     "cultura"
+    ],
+    [
+     "o",
+     "e esporte"
+    ]
+   ]
+  },
+  {
+   "from": 4.6,
+   "to": 7.9,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "música"
+    ],
+    [
+     "g",
+     "e percussão"
+    ]
+   ]
+  },
+  {
+   "from": 11.1,
+   "to": 14.8,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "no esporte"
+    ],
+    [
+     "g",
+     "muitas conquistas"
+    ]
+   ]
+  },
+  {
+   "from": 15.2,
+   "to": 19.5,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "dança"
+    ],
+    [
+     "g",
+     "e arte"
+    ]
+   ]
+  },
+  {
+   "from": 23.25,
+   "to": 27.9,
+   "cy": 1380,
+   "lines": [
+    [
+     "m",
+     "cultura e esporte"
+    ],
+    [
+     "o",
+     "no bairro"
+    ],
+    [
+     "x",
+     "Instituto Iasme · Associação Esportiva Mascote"
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "lufs": -16
+ }
+}

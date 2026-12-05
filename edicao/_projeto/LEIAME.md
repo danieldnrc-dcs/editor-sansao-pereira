@@ -13,3 +13,7 @@
 - `sel_fn.txt` e `projeto_fn.json`. "FOTO" = foto IMG_5054 (2,8 s, sem som). Gravado no mesmo ponto do clube da Vila Curuça.
 - v2: `sel_fn2.txt` e `projeto_fn2.json`, com clipes do Drive (IMG_5045 virada 180°, IMG_5080 girada 90°). Legendas das falas em `titles`.
 - v3: `sel_fn3.txt` (5ª coluna 1 = mantém o som; 0 = mudo) e `projeto_fn3.json`. Sem foto e sem "homenagem"; entra a IMG_5076 (troféu levantado).
+
+# Projeto de cultura e esporte (Instituto Iasme e Associação Esportiva Mascote), stories
+
+- `sel_ia.txt` (4ª coluna 1 = mantém o som) e `projeto_ia.json`. Clipes da subpasta do Drive (IMG_5084–5098), gravados às 14h15–14h25.
