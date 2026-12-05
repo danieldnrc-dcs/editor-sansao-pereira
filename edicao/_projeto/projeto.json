@@ -1,0 +1,177 @@
+{
+ "name": "visita",
+ "main": "montagem.mov",
+ "fps": "30000/1001",
+ "sharpen": 0.25,
+ "titles": [
+  {
+   "ready": true,
+   "dark": true,
+   "to": 2.85,
+   "cy": 1330,
+   "lines": [
+    [
+     "m",
+     "sábado de visitas no"
+    ],
+    [
+     "o",
+     "Itaim"
+    ],
+    [
+     "o",
+     "Paulista"
+    ]
+   ]
+  },
+  {
+   "from": 3.25,
+   "to": 7.2,
+   "cy": 1380,
+   "lines": [
+    [
+     "s",
+     "primeira parada"
+    ],
+    [
+     "b",
+     "Vila Curuça"
+    ]
+   ]
+  },
+  {
+   "from": 14.4,
+   "to": 17.6,
+   "cy": 1380,
+   "lines": [
+    [
+     "s",
+     "conversa de perto"
+    ],
+    [
+     "g",
+     "com os moradores"
+    ]
+   ]
+  },
+  {
+   "from": 18.05,
+   "to": 21.1,
+   "cy": 1330,
+   "lines": [
+    [
+     "s",
+     "segunda parada"
+    ],
+    [
+     "o",
+     "Jardim das"
+    ],
+    [
+     "o",
+     "Oliveiras"
+    ]
+   ]
+  },
+  {
+   "from": 25.8,
+   "to": 28.6,
+   "cy": 1380,
+   "lines": [
+    [
+     "s",
+     "ouvindo as demandas"
+    ],
+    [
+     "g",
+     "da comunidade"
+    ]
+   ]
+  },
+  {
+   "from": 34.15,
+   "to": 38.7,
+   "cy": 1360,
+   "lines": [
+    [
+     "m",
+     "presente"
+    ],
+    [
+     "o",
+     "nos bairros"
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  [
+   3.013,
+   1.1,
+   "flash"
+  ],
+  [
+   5.015,
+   1.0,
+   "soft"
+  ],
+  [
+   7.417,
+   1.1,
+   "soft"
+  ],
+  [
+   9.62,
+   1.0,
+   "soft"
+  ],
+  [
+   12.422,
+   1.1,
+   "soft"
+  ],
+  [
+   14.224,
+   1.0,
+   "soft"
+  ],
+  [
+   17.828,
+   1.1,
+   "flash"
+  ],
+  [
+   20.53,
+   1.0,
+   "soft"
+  ],
+  [
+   23.534,
+   1.1,
+   "soft"
+  ],
+  [
+   25.636,
+   1.0,
+   "soft"
+  ],
+  [
+   28.739,
+   1.1,
+   "soft"
+  ],
+  [
+   31.241,
+   1.0,
+   "soft"
+  ],
+  [
+   33.944,
+   1.1,
+   "flash"
+  ]
+ ],
+ "audio": {
+  "lufs": -16
+ }
+}
