@@ -17,3 +17,7 @@
 # Projeto de cultura e esporte (Instituto Iasme e Associação Esportiva Mascote), stories
 
 - `sel_ia.txt` (4ª coluna 1 = mantém o som) e `projeto_ia.json`. Clipes da subpasta do Drive (IMG_5084–5098), gravados às 14h15–14h25.
+
+# Final da Copa, feed (v1)
+
+- `feed.py` monta `montagem_feed.mov` (falas com som, demais clipes mudos), as coberturas e as legendas, e grava `projeto_feed.json`.

@@ -1,0 +1,394 @@
+{
+ "name": "feed",
+ "main": "montagem_feed.mov",
+ "fps": "30000/1001",
+ "sharpen": 0.25,
+ "broll": [
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/ae606c06-IMG_5042.mov",
+   "ss": 4.5,
+   "at": 14.113,
+   "dur": 2.5
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/cc3257e9-IMG_5046.mov",
+   "ss": 0.5,
+   "at": 16.613,
+   "dur": 2.3
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/drive/IMG_5044.MOV",
+   "ss": 2.0,
+   "at": 18.913,
+   "dur": 2.5
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/e861f27f-IMG_5051.mov",
+   "ss": 2.0,
+   "at": 25.021,
+   "dur": 2.8
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/6f800546-IMG_5052.mov",
+   "ss": 2.0,
+   "at": 27.821,
+   "dur": 2.8
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/drive/IMG_5061.MOV",
+   "ss": 0.5,
+   "at": 30.621,
+   "dur": 2.4
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/9f43badd-IMG_5068.mov",
+   "ss": 0.2,
+   "at": 33.021,
+   "dur": 2.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/drive/IMG_5057.MOV",
+   "ss": 1.0,
+   "at": 38.837,
+   "dur": 2.2
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/drive/IMG_5076.MOV",
+   "ss": 12.0,
+   "at": 49.447,
+   "dur": 5.4
+  }
+ ],
+ "shots": [
+  [
+   2.613,
+   1.08,
+   "soft"
+  ],
+  [
+   5.215,
+   1.0,
+   "flash"
+  ],
+  [
+   10.22,
+   1.08,
+   "soft"
+  ],
+  [
+   13.223,
+   1.0,
+   "soft"
+  ],
+  [
+   21.431,
+   1.08,
+   "soft"
+  ],
+  [
+   36.847,
+   1.0,
+   "soft"
+  ],
+  [
+   42.953,
+   1.08,
+   "flash"
+  ],
+  [
+   46.957,
+   1.0,
+   "soft"
+  ],
+  [
+   54.865,
+   1.08,
+   "flash"
+  ],
+  [
+   57.868,
+   1.0,
+   "soft"
+  ]
+ ],
+ "titles": [
+  {
+   "ready": true,
+   "dark": true,
+   "to": 2.45,
+   "cy": 1330,
+   "lines": [
+    [
+     "m",
+     "final da Copa do"
+    ],
+    [
+     "o",
+     "Piscinão"
+    ],
+    [
+     "o",
+     "Ninica"
+    ]
+   ]
+  },
+  {
+   "from": 13.313,
+   "to": 15.763,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "é um vereador que está"
+    ],
+    [
+     "g",
+     "junto com a gente"
+    ]
+   ]
+  },
+  {
+   "from": 15.813,
+   "to": 17.613,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "junto com a comunidade"
+    ],
+    [
+     "g",
+     "ajudando todo mundo"
+    ]
+   ]
+  },
+  {
+   "from": 17.663,
+   "to": 19.463,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "ajudando a ONG"
+    ],
+    [
+     "g",
+     "e o piscinão"
+    ]
+   ]
+  },
+  {
+   "from": 19.513,
+   "to": 21.313,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "ajudando"
+    ],
+    [
+     "g",
+     "a comunidade"
+    ]
+   ]
+  },
+  {
+   "from": 22.221,
+   "to": 23.921,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "esporte"
+    ],
+    [
+     "g",
+     "é saúde"
+    ]
+   ]
+  },
+  {
+   "from": 23.971,
+   "to": 26.321,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "esporte é isso aí"
+    ],
+    [
+     "g",
+     "é para nós mesmos"
+    ]
+   ]
+  },
+  {
+   "from": 26.371,
+   "to": 29.421,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "o que puder, tiver ao nosso alcance"
+    ],
+    [
+     "g",
+     "conta com a gente"
+    ]
+   ]
+  },
+  {
+   "from": 29.471,
+   "to": 33.021,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "a primeira Copa do"
+    ],
+    [
+     "g",
+     "Piscinão aqui do Ninica"
+    ]
+   ]
+  },
+  {
+   "from": 33.071,
+   "to": 36.721,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "pode contar com nós"
+    ],
+    [
+     "g",
+     "aqui, família"
+    ]
+   ]
+  },
+  {
+   "from": 36.937,
+   "to": 38.937,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "uma bela festa"
+    ],
+    [
+     "g",
+     "um belo campeonato"
+    ]
+   ]
+  },
+  {
+   "from": 38.987,
+   "to": 40.737,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "espero que"
+    ],
+    [
+     "g",
+     "tenha mais"
+    ]
+   ]
+  },
+  {
+   "from": 40.837,
+   "to": 42.837,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "agradecer"
+    ],
+    [
+     "g",
+     "o vereador"
+    ]
+   ]
+  },
+  {
+   "from": 47.147,
+   "to": 49.347,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "Deus ilumine e abençoe"
+    ],
+    [
+     "g",
+     "a todos vocês"
+    ]
+   ]
+  },
+  {
+   "from": 49.397,
+   "to": 51.897,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "quero parabenizar"
+    ],
+    [
+     "g",
+     "o Fluminense"
+    ]
+   ]
+  },
+  {
+   "from": 51.947,
+   "to": 54.747,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "o campeão Fluminense"
+    ],
+    [
+     "g",
+     "em primeiro lugar"
+    ]
+   ]
+  },
+  {
+   "from": 58.06,
+   "to": 62.56,
+   "cy": 1380,
+   "lines": [
+    [
+     "m",
+     "parabéns a todos os"
+    ],
+    [
+     "o",
+     "atletas"
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "lufs": -15
+ }
+}
