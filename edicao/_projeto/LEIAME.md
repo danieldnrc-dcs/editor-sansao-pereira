@@ -25,3 +25,8 @@
 # Natal Solidário, Jardim Ganhembu (stories v1)
 
 - `natal_st.py` monta a sequência (tudo mudo) e grava `projeto_natal_st.json`. Primeira leva: IMG_5105–5120.
+
+# Compilado da agenda de 05/12, feed (v1)
+
+- `mapa3d.py` desenha o mapa 3D (distritos de SP do repositório codigourbano/distritos-sp; carrinho com o rosto do vereador: Itaim Paulista → São Miguel → Jd. Ganhembu, ponto aproximado). `sfx.py` sintetiza os efeitos (motor, buzina, whoosh, pop, ding), mixados só no trecho do mapa e abaixados quando ele fala.
+- `compilado.py` monta a sequência (fala do 5142 conduzindo, dia em ordem cronológica no meio), põe a legenda logo abaixo do pescoço quando ele aparece (rosto detectado; 5072 fixo em 1130) e grava `projeto_compilado.json`.
