@@ -1,0 +1,108 @@
+{
+ "name": "final",
+ "main": "montagem_fn.mov",
+ "fps": "30000/1001",
+ "sharpen": 0.25,
+ "titles": [
+  {
+   "ready": true,
+   "dark": true,
+   "to": 2.45,
+   "cy": 1330,
+   "lines": [
+    [
+     "m",
+     "final da Copa do"
+    ],
+    [
+     "o",
+     "Piscinão"
+    ],
+    [
+     "o",
+     "Ninica"
+    ]
+   ]
+  },
+  {
+   "from": 17.9,
+   "to": 21.5,
+   "cy": 1400,
+   "lines": [
+    [
+     "s",
+     "entrega"
+    ],
+    [
+     "g",
+     "dos troféus"
+    ]
+   ]
+  },
+  {
+   "from": 32.4,
+   "to": 36.9,
+   "cy": 1380,
+   "lines": [
+    [
+     "m",
+     "parabéns a todos os"
+    ],
+    [
+     "o",
+     "atletas"
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  [
+   2.613,
+   1.1,
+   "soft"
+  ],
+  [
+   5.215,
+   1.0,
+   "flash"
+  ],
+  [
+   10.721,
+   1.1,
+   "soft"
+  ],
+  [
+   13.724,
+   1.0,
+   "soft"
+  ],
+  [
+   17.728,
+   1.1,
+   "soft"
+  ],
+  [
+   21.732,
+   1.0,
+   "soft"
+  ],
+  [
+   24.434,
+   1.1,
+   "flash"
+  ],
+  [
+   29.439,
+   1.0,
+   "flash"
+  ],
+  [
+   32.209,
+   1.1,
+   "soft"
+  ]
+ ],
+ "audio": {
+  "lufs": -16
+ }
+}

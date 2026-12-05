@@ -7,3 +7,7 @@
 # Telecentro (05/12/2026)
 
 - `sel_tc.txt` e `projeto_tc.json`: vídeo separado do telecentro (IMG_5001–5010, sem a 5004, que tem 0,8 s). O bairro não foi confirmado, então não aparece na tela.
+
+# Final da Copa do Piscinão Ninica, stories (05/12/2026)
+
+- `sel_fn.txt` e `projeto_fn.json`. "FOTO" = foto IMG_5054 (2,8 s, sem som). Gravado no mesmo ponto do clube da Vila Curuça.
