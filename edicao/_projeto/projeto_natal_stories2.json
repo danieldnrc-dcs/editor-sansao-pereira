@@ -1,0 +1,228 @@
+{
+ "name": "natalst2",
+ "main": "montagem_natal_st2.mov",
+ "fps": "30000/1001",
+ "sharpen": 0.25,
+ "shots": [
+  [
+   2.813,
+   1.08,
+   "soft"
+  ],
+  [
+   5.816,
+   1.0,
+   "soft"
+  ],
+  [
+   8.819,
+   1.08,
+   "soft"
+  ],
+  [
+   11.521,
+   1.0,
+   "soft"
+  ],
+  [
+   15.025,
+   1.08,
+   "soft"
+  ],
+  [
+   18.328,
+   1.0,
+   "flash"
+  ],
+  [
+   21.331,
+   1.08,
+   "soft"
+  ],
+  [
+   23.834,
+   1.0,
+   "soft"
+  ],
+  [
+   26.737,
+   1.08,
+   "soft"
+  ],
+  [
+   29.74,
+   1.0,
+   "flash"
+  ],
+  [
+   33.243,
+   1.08,
+   "soft"
+  ],
+  [
+   36.446,
+   1.0,
+   "soft"
+  ],
+  [
+   39.149,
+   1.08,
+   "flash"
+  ],
+  [
+   42.953,
+   1.0,
+   "soft"
+  ],
+  [
+   46.456,
+   1.08,
+   "soft"
+  ],
+  [
+   48.458,
+   1.0,
+   "soft"
+  ],
+  [
+   51.161,
+   1.08,
+   "soft"
+  ],
+  [
+   55.165,
+   1.0,
+   "flash"
+  ]
+ ],
+ "titles": [
+  {
+   "ready": true,
+   "dark": true,
+   "to": 2.6528,
+   "cy": 1330,
+   "lines": [
+    [
+     "m",
+     "Natal Solidário no"
+    ],
+    [
+     "o",
+     "Jardim"
+    ],
+    [
+     "o",
+     "Ganhembu"
+    ]
+   ]
+  },
+  {
+   "from": 3.0,
+   "to": 8.71,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "extremo sul"
+    ],
+    [
+     "g",
+     "de São Paulo"
+    ]
+   ]
+  },
+  {
+   "from": 11.71,
+   "to": 18.22,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "ao lado dos"
+    ],
+    [
+     "g",
+     "voluntários do projeto"
+    ]
+   ]
+  },
+  {
+   "from": 18.52,
+   "to": 21.22,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "presentes"
+    ],
+    [
+     "g",
+     "para as crianças"
+    ]
+   ]
+  },
+  {
+   "from": 24.02,
+   "to": 29.63,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "entrega"
+    ],
+    [
+     "g",
+     "dos presentes"
+    ]
+   ]
+  },
+  {
+   "from": 29.93,
+   "to": 36.34,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "e a visita do"
+    ],
+    [
+     "g",
+     "Papai Noel"
+    ]
+   ]
+  },
+  {
+   "from": 43.14,
+   "to": 48.35,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "um Natal"
+    ],
+    [
+     "g",
+     "de mais alegria"
+    ]
+   ]
+  },
+  {
+   "from": 55.36,
+   "to": 58.86,
+   "cy": 1380,
+   "lines": [
+    [
+     "m",
+     "parceiros de quem"
+    ],
+    [
+     "o",
+     "faz o bem"
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "lufs": -16
+ }
+}
