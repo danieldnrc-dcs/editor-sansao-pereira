@@ -1,0 +1,385 @@
+{
+ "name": "natalfeed2",
+ "main": "montagem_natal_feed2.mov",
+ "fps": "30000/1001",
+ "sharpen": 0.25,
+ "broll": [
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/edicao/mapa_carrinho.mov",
+   "ss": 0,
+   "at": 0.0,
+   "dur": 7.95
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/491b0cbd-IMG_5134.mov",
+   "ss": 0.2,
+   "at": 38.805,
+   "dur": 1.75
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/398bc5e5-IMG_5121.mov",
+   "ss": 0.5,
+   "at": 42.455,
+   "dur": 2.7
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/7b4ed8a2-IMG_5127.mov",
+   "ss": 0.8,
+   "at": 45.155,
+   "dur": 2.9
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/2e4df7b1-IMG_5119.mov",
+   "ss": 2.0,
+   "at": 48.055,
+   "dur": 3.2
+  }
+ ],
+ "shots": [
+  [
+   10.988,
+   1.08,
+   "flash"
+  ],
+  [
+   13.79,
+   1.0,
+   "soft"
+  ],
+  [
+   16.793,
+   1.08,
+   "soft"
+  ],
+  [
+   19.796,
+   1.0,
+   "soft"
+  ],
+  [
+   23.1,
+   1.08,
+   "soft"
+  ],
+  [
+   25.602,
+   1.0,
+   "soft"
+  ],
+  [
+   28.505,
+   1.08,
+   "soft"
+  ],
+  [
+   32.009,
+   1.0,
+   "soft"
+  ],
+  [
+   35.212,
+   1.08,
+   "soft"
+  ],
+  [
+   38.715,
+   1.0,
+   "flash"
+  ],
+  [
+   56.333,
+   1.08,
+   "flash"
+  ]
+ ],
+ "titles": [
+  {
+   "from": 0.15,
+   "to": 1.85,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "do extremo leste"
+    ],
+    [
+     "g",
+     "ao extremo sul"
+    ]
+   ]
+  },
+  {
+   "from": 1.9,
+   "to": 5.0,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "saímos de casa"
+    ],
+    [
+     "g",
+     "às 6 horas da manhã"
+    ]
+   ]
+  },
+  {
+   "from": 5.25,
+   "to": 7.9,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "agora, por volta"
+    ],
+    [
+     "g",
+     "das 17 horas"
+    ]
+   ]
+  },
+  {
+   "from": 8.25,
+   "to": 10.9,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "ainda estamos aqui no"
+    ],
+    [
+     "g",
+     "extremo sul, ouvindo as pessoas"
+    ]
+   ]
+  },
+  {
+   "from": 38.855,
+   "to": 40.555,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "já participamos de"
+    ],
+    [
+     "g",
+     "diversos eventos"
+    ]
+   ]
+  },
+  {
+   "from": 40.855,
+   "to": 42.355,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "é nisso que"
+    ],
+    [
+     "g",
+     "nós acreditamos"
+    ]
+   ]
+  },
+  {
+   "from": 42.705,
+   "to": 45.105,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "estar perto das pessoas"
+    ],
+    [
+     "g",
+     "da comunidade, da periferia"
+    ]
+   ]
+  },
+  {
+   "from": 45.255,
+   "to": 47.905,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "conversando, ouvindo"
+    ],
+    [
+     "g",
+     "os problemas, ajudando"
+    ]
+   ]
+  },
+  {
+   "from": 48.205,
+   "to": 51.155,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "naquilo que está dentro das"
+    ],
+    [
+     "g",
+     "nossas possibilidades"
+    ]
+   ]
+  },
+  {
+   "from": 51.655,
+   "to": 53.355,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "então, conte"
+    ],
+    [
+     "g",
+     "conosco sempre"
+    ]
+   ]
+  },
+  {
+   "from": 53.655,
+   "to": 56.155,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "esse vereador amigo"
+    ],
+    [
+     "g",
+     "Sansão Pereira. Forte abraço!"
+    ]
+   ]
+  },
+  {
+   "from": 11.13,
+   "to": 16.38,
+   "cy": 1330,
+   "lines": [
+    [
+     "m",
+     "Natal Solidário no"
+    ],
+    [
+     "o",
+     "Jardim"
+    ],
+    [
+     "o",
+     "Ganhembu"
+    ]
+   ]
+  },
+  {
+   "from": 19.99,
+   "to": 22.99,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "ao lado dos"
+    ],
+    [
+     "g",
+     "voluntários do projeto"
+    ]
+   ]
+  },
+  {
+   "from": 23.29,
+   "to": 25.49,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "presentes"
+    ],
+    [
+     "g",
+     "para as crianças"
+    ]
+   ]
+  },
+  {
+   "from": 25.79,
+   "to": 28.4,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "entrega"
+    ],
+    [
+     "g",
+     "dos presentes"
+    ]
+   ]
+  },
+  {
+   "from": 28.7,
+   "to": 31.9,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "e a visita do"
+    ],
+    [
+     "g",
+     "Papai Noel"
+    ]
+   ]
+  },
+  {
+   "from": 35.4,
+   "to": 38.61,
+   "cy": 1420,
+   "lines": [
+    [
+     "s",
+     "um Natal"
+    ],
+    [
+     "g",
+     "de mais alegria"
+    ]
+   ]
+  },
+  {
+   "from": 56.52,
+   "to": 60.03,
+   "cy": 1380,
+   "lines": [
+    [
+     "m",
+     "parceiros de quem"
+    ],
+    [
+     "o",
+     "faz o bem"
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "lufs": -15
+ }
+}
