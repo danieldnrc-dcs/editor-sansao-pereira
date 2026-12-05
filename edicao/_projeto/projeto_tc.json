@@ -1,0 +1,114 @@
+{
+ "name": "telecentro",
+ "main": "montagem_tc.mov",
+ "fps": "30000/1001",
+ "sharpen": 0.25,
+ "titles": [
+  {
+   "ready": true,
+   "dark": true,
+   "to": 2.75,
+   "cy": 1340,
+   "lines": [
+    [
+     "m",
+     "terceira parada no Itaim Paulista"
+    ],
+    [
+     "o",
+     "telecentro"
+    ]
+   ]
+  },
+  {
+   "from": 8.45,
+   "to": 11.8,
+   "cy": 1400,
+   "lines": [
+    [
+     "s",
+     "conhecendo de perto"
+    ],
+    [
+     "g",
+     "o atendimento"
+    ]
+   ]
+  },
+  {
+   "from": 15.5,
+   "to": 18.5,
+   "cy": 1400,
+   "lines": [
+    [
+     "s",
+     "percorrendo"
+    ],
+    [
+     "g",
+     "todo o espaço"
+    ]
+   ]
+  },
+  {
+   "from": 24.95,
+   "to": 27.6,
+   "cy": 1360,
+   "lines": [
+    [
+     "m",
+     "inclusão digital"
+    ],
+    [
+     "o",
+     "no bairro"
+    ]
+   ]
+  }
+ ],
+ "shots": [
+  [
+   2.913,
+   1.1,
+   "soft"
+  ],
+  [
+   5.716,
+   1.0,
+   "soft"
+  ],
+  [
+   8.218,
+   1.1,
+   "soft"
+  ],
+  [
+   12.022,
+   1.0,
+   "soft"
+  ],
+  [
+   15.325,
+   1.1,
+   "flash"
+  ],
+  [
+   18.729,
+   1.0,
+   "soft"
+  ],
+  [
+   21.131,
+   1.1,
+   "soft"
+  ],
+  [
+   24.735,
+   1.0,
+   "flash"
+  ]
+ ],
+ "audio": {
+  "lufs": -16
+ }
+}

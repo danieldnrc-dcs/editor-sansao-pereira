@@ -3,3 +3,7 @@
 - `sel.txt`: clipes usados, na ordem, com início e fim (s) no bruto. Cada trecho foi levado a 1080x1920, 29,97 fps, som com loudnorm -20, e todos foram concatenados em `montagem.mov`, que é o `main` do projeto.
 - `projeto.json`: títulos, planos e som (o motor é `scripts/editor.py`).
 - Bairros: clube = Vila Curuça (IMG_4955–4966); campo = Jardim das Oliveiras (IMG_4967–4981). Sala de informática (IMG_5002–5006) ficou fora.
+
+# Telecentro (05/12/2026)
+
+- `sel_tc.txt` e `projeto_tc.json`: vídeo separado do telecentro (IMG_5001–5010, sem a 5004, que tem 0,8 s). O bairro não foi confirmado, então não aparece na tela.
