@@ -1,0 +1,404 @@
+{
+ "name": "feed2",
+ "main": "montagem_feed2.mov",
+ "fps": "30000/1001",
+ "sharpen": 0.25,
+ "broll": [
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/ae606c06-IMG_5042.mov",
+   "ss": 4.5,
+   "at": 17.416,
+   "dur": 2.5
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/cc3257e9-IMG_5046.mov",
+   "ss": 0.5,
+   "at": 19.916,
+   "dur": 2.3
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/drive/IMG_5044.MOV",
+   "ss": 2.0,
+   "at": 22.216,
+   "dur": 2.5
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/e861f27f-IMG_5051.mov",
+   "ss": 2.0,
+   "at": 28.325,
+   "dur": 2.8
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/6f800546-IMG_5052.mov",
+   "ss": 2.0,
+   "at": 31.125,
+   "dur": 2.8
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/drive/IMG_5061.MOV",
+   "ss": 0.5,
+   "at": 33.925,
+   "dur": 2.4
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/9f43badd-IMG_5068.mov",
+   "ss": 0.2,
+   "at": 36.325,
+   "dur": 2.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/drive/IMG_5057.MOV",
+   "ss": 1.0,
+   "at": 42.14,
+   "dur": 2.2
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/drive/IMG_5076.MOV",
+   "ss": 12.0,
+   "at": 52.75,
+   "dur": 5.4
+  }
+ ],
+ "shots": [
+  [
+   0.01,
+   1.12,
+   "flash"
+  ],
+  [
+   3.313,
+   1.08,
+   "flash"
+  ],
+  [
+   5.916,
+   1.0,
+   "soft"
+  ],
+  [
+   8.518,
+   1.08,
+   "flash"
+  ],
+  [
+   13.524,
+   1.0,
+   "soft"
+  ],
+  [
+   16.527,
+   1.08,
+   "soft"
+  ],
+  [
+   24.735,
+   1.0,
+   "soft"
+  ],
+  [
+   40.15,
+   1.08,
+   "soft"
+  ],
+  [
+   46.256,
+   1.0,
+   "flash"
+  ],
+  [
+   50.26,
+   1.08,
+   "soft"
+  ],
+  [
+   58.168,
+   1.0,
+   "flash"
+  ],
+  [
+   61.171,
+   1.08,
+   "soft"
+  ]
+ ],
+ "titles": [
+  {
+   "ready": true,
+   "dark": true,
+   "to": 3.2,
+   "cy": 1330,
+   "lines": [
+    [
+     "m",
+     "final da Copa do"
+    ],
+    [
+     "o",
+     "Piscinão"
+    ],
+    [
+     "o",
+     "Ninica"
+    ]
+   ]
+  },
+  {
+   "from": 16.616,
+   "to": 19.067,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "é um vereador que está"
+    ],
+    [
+     "g",
+     "junto com a gente"
+    ]
+   ]
+  },
+  {
+   "from": 19.116,
+   "to": 20.916,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "junto com a comunidade"
+    ],
+    [
+     "g",
+     "ajudando todo mundo"
+    ]
+   ]
+  },
+  {
+   "from": 20.966,
+   "to": 22.767,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "ajudando a ONG"
+    ],
+    [
+     "g",
+     "e o piscinão"
+    ]
+   ]
+  },
+  {
+   "from": 22.817,
+   "to": 24.616,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "ajudando"
+    ],
+    [
+     "g",
+     "a comunidade"
+    ]
+   ]
+  },
+  {
+   "from": 25.525,
+   "to": 27.225,
+   "cy": 1130,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "esporte"
+    ],
+    [
+     "g",
+     "é saúde"
+    ]
+   ]
+  },
+  {
+   "from": 27.275,
+   "to": 29.625,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "esporte é isso aí"
+    ],
+    [
+     "g",
+     "é para nós mesmos"
+    ]
+   ]
+  },
+  {
+   "from": 29.675,
+   "to": 32.725,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "o que puder, tiver ao nosso alcance"
+    ],
+    [
+     "g",
+     "conta com a gente"
+    ]
+   ]
+  },
+  {
+   "from": 32.775,
+   "to": 36.325,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "a primeira Copa do"
+    ],
+    [
+     "g",
+     "Piscinão aqui do Ninica"
+    ]
+   ]
+  },
+  {
+   "from": 36.375,
+   "to": 40.025,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "pode contar com nós"
+    ],
+    [
+     "g",
+     "aqui, família"
+    ]
+   ]
+  },
+  {
+   "from": 40.24,
+   "to": 42.24,
+   "cy": 1083,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "uma bela festa"
+    ],
+    [
+     "g",
+     "um belo campeonato"
+    ]
+   ]
+  },
+  {
+   "from": 42.29,
+   "to": 44.04,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "espero que"
+    ],
+    [
+     "g",
+     "tenha mais"
+    ]
+   ]
+  },
+  {
+   "from": 44.14,
+   "to": 46.14,
+   "cy": 1092,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "agradecer"
+    ],
+    [
+     "g",
+     "o vereador"
+    ]
+   ]
+  },
+  {
+   "from": 50.45,
+   "to": 52.65,
+   "cy": 998,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "Deus ilumine e abençoe"
+    ],
+    [
+     "g",
+     "a todos vocês"
+    ]
+   ]
+  },
+  {
+   "from": 52.7,
+   "to": 55.2,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "quero parabenizar"
+    ],
+    [
+     "g",
+     "o Fluminense"
+    ]
+   ]
+  },
+  {
+   "from": 55.25,
+   "to": 58.05,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "o campeão Fluminense"
+    ],
+    [
+     "g",
+     "em primeiro lugar"
+    ]
+   ]
+  },
+  {
+   "from": 61.36,
+   "to": 65.87,
+   "cy": 1380,
+   "lines": [
+    [
+     "m",
+     "parabéns a todos os"
+    ],
+    [
+     "o",
+     "atletas"
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "lufs": -15
+ }
+}

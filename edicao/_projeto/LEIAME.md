@@ -31,3 +31,8 @@
 - `mapa3d.py` desenha o mapa 3D (distritos de SP do repositório codigourbano/distritos-sp; carrinho com o rosto do vereador: Itaim Paulista → São Miguel → Jd. Ganhembu, ponto aproximado). `sfx.py` sintetiza os efeitos (motor, buzina, whoosh, pop, ding), mixados só no trecho do mapa e abaixados quando ele fala.
 - `compilado.py` monta a sequência (fala do 5142 conduzindo, dia em ordem cronológica no meio), põe a legenda logo abaixo do pescoço quando ele aparece (rosto detectado; 5072 fixo em 1130) e grava `projeto_compilado.json`.
 - v2: fundo do mapa em azul-escuro com degradê e malha quadriculada sutil (`mapa3d.py` gera `mapa3d_azul.mov`; `projeto_compilado2.json`).
+
+# Final da Copa, feed (v2)
+
+- `feed2.py`: igual ao v1, mas abre com gancho de áudio (IMG_5076 24,0–27,3 s, "é campeão!" com o troféu erguido) e o título "final da Copa do Piscinão Ninica" já na tela, com flash e zoom. Legendas de quem fala na câmera ficam logo abaixo do pescoço (rosto detectado; 5072 fixo em 1130); sobre coberturas, continuam em 1400.
+- Padrão para os próximos vídeos de feed: abrir com áudio forte + título nos 3 primeiros segundos.
