@@ -36,3 +36,8 @@
 
 - `feed2.py`: igual ao v1, mas abre com gancho de áudio (IMG_5076 24,0–27,3 s, "é campeão!" com o troféu erguido) e o título "final da Copa do Piscinão Ninica" já na tela, com flash e zoom. Legendas de quem fala na câmera ficam logo abaixo do pescoço (rosto detectado; 5072 fixo em 1130); sobre coberturas, continuam em 1400.
 - Padrão para os próximos vídeos de feed: abrir com áudio forte + título nos 3 primeiros segundos.
+
+# Final da Copa, feed (v3)
+
+- `feed3.py`: abre com FALA desde o primeiro quadro: locutor (IMG_5045 6,85–11,2 s, "é um vereador que está junto com a gente, junto com a comunidade") sobre o troféu erguido (5076 24,0 s), título no alto (cy 620) nos 3,2 s iniciais. O resto da fala do locutor (11,2–15,0) segue no lugar de antes.
+- Padrão de feed: o gancho tem de ser FALA desde o começo (não só som ambiente) + título nos 3 primeiros segundos.
