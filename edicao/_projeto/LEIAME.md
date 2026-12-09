@@ -50,3 +50,7 @@
 
 - `feed4.py`: falas emendadas, com intervalos curtos. Locutor contínuo (5045 6,85–15,0) com coberturas; vereador (5072 6,6–21,4); organizador (5072 22,05–28,2); vereador (5080); fecha com 3 s de troféu (5076 17,4). Saíram os trechos mudos 5032, 5033, 5041, 5075 e 5077; 40 s.
 - v2 (`chefe2.py`): a chefe de gabinete é a Jessica. Entram as imagens dela no Ninica, entregando medalhas e placas (5061 0–4,5; 5048 0–3; 5073 5,5–11), com o título "final da Copa do Piscinão Ninica"; 42,5 s.
+
+# Natal Solidário, fotos e vídeos da pasta do Drive (v1)
+
+- Pasta 16T7PevaMEYeQG3AXFb_ZSUGJSydT4-44: 169 HEIC, 65 fotos do WhatsApp, 4 vídeos (sem fala aproveitável). `conv_natal.py` converte as HEIC e gera as folhas de contato; `natal_fotos.py` monta (fotos com pan lateral, tudo mudo), priorizando grupos grandes, multidão em volta do Papai Noel e presentes. Não há foto da mesa de comida na pasta.
