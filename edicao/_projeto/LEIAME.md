@@ -45,3 +45,7 @@
 # Visita com a chefe de gabinete, stories (v1)
 
 - `chefe.py`: só imagens (mudo), priorizando os takes em que a chefe de gabinete aparece (moça de cabelo comprido e blazer azul-marinho): Jardim das Oliveiras (4970, 4971, 4979-4981) e telecentro (5001, 5002, 5005, 5007, 5010). Grava `projeto_chefe.json`.
+
+# Final da Copa, feed (v4)
+
+- `feed4.py`: falas emendadas, com intervalos curtos. Locutor contínuo (5045 6,85–15,0) com coberturas; vereador (5072 6,6–21,4); organizador (5072 22,05–28,2); vereador (5080); fecha com 3 s de troféu (5076 17,4). Saíram os trechos mudos 5032, 5033, 5041, 5075 e 5077; 40 s.
