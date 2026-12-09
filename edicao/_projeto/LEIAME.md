@@ -41,3 +41,7 @@
 
 - `feed3.py`: abre com FALA desde o primeiro quadro: locutor (IMG_5045 6,85–11,2 s, "é um vereador que está junto com a gente, junto com a comunidade") sobre o troféu erguido (5076 24,0 s), título no alto (cy 620) nos 3,2 s iniciais. O resto da fala do locutor (11,2–15,0) segue no lugar de antes.
 - Padrão de feed: o gancho tem de ser FALA desde o começo (não só som ambiente) + título nos 3 primeiros segundos.
+
+# Visita com a chefe de gabinete, stories (v1)
+
+- `chefe.py`: só imagens (mudo), priorizando os takes em que a chefe de gabinete aparece (moça de cabelo comprido e blazer azul-marinho): Jardim das Oliveiras (4970, 4971, 4979-4981) e telecentro (5001, 5002, 5005, 5007, 5010). Grava `projeto_chefe.json`.
