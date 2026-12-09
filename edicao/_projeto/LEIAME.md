@@ -49,3 +49,4 @@
 # Final da Copa, feed (v4)
 
 - `feed4.py`: falas emendadas, com intervalos curtos. Locutor contínuo (5045 6,85–15,0) com coberturas; vereador (5072 6,6–21,4); organizador (5072 22,05–28,2); vereador (5080); fecha com 3 s de troféu (5076 17,4). Saíram os trechos mudos 5032, 5033, 5041, 5075 e 5077; 40 s.
+- v2 (`chefe2.py`): a chefe de gabinete é a Jessica. Entram as imagens dela no Ninica, entregando medalhas e placas (5061 0–4,5; 5048 0–3; 5073 5,5–11), com o título "final da Copa do Piscinão Ninica"; 42,5 s.
