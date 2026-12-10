@@ -58,3 +58,4 @@
 # CPI dos Grandes Devedores, última reunião do ano (v1)
 
 - Vídeo já editado (Drive 12Ak7ge85hvINqLILZHDfeZUvhQGQpF1R, com trilha); só ganhou títulos em `projeto_cpi.json` (`main` = o próprio vídeo em ProRes). Títulos de 5,3 bi e 2027 ficam no alto (cy 620/400) para não cobrir a placa "Presidente".
+- mensagem-evento-15-anos-v1: ev_h.py (horizontal 1920x1080, cortes de respiro/gagueira via ev_keep.json, legendas e títulos)
