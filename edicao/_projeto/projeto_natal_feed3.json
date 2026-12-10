@@ -1,0 +1,799 @@
+{
+ "name": "natalfeed3",
+ "main": "montagem_natal_feed3.mov",
+ "fps": "30000/1001",
+ "sharpen": 0.25,
+ "broll": [
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/natal_dl/WhatsApp_Video_2026-12-06_at_07.21.40.mp4",
+   "ss": 2.0,
+   "at": 8.441,
+   "dur": 2.0
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/59751e30-IMG_5118.mov",
+   "ss": 0.5,
+   "at": 14.677,
+   "dur": 3.0
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/natal_dl/WhatsApp_Video_2026-12-06_at_07.21.44.mp4",
+   "ss": 0.5,
+   "at": 22.389,
+   "dur": 2.7
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/natal_dl/WhatsApp_Video_2026-12-06_at_07.21.38.mp4",
+   "ss": 2.0,
+   "at": 43.675,
+   "dur": 2.0
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/53b6eca7-IMG_5117.mov",
+   "ss": 0.3,
+   "at": 50.617,
+   "dur": 2.8
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/natal_dl/WhatsApp_Video_2026-12-06_at_07.20.37.mp4",
+   "ss": 0.5,
+   "at": 57.057,
+   "dur": 3.2
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/2b565711-IMG_5123.mov",
+   "ss": 1.0,
+   "at": 69.567,
+   "dur": 3.3
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/398bc5e5-IMG_5121.mov",
+   "ss": 0.5,
+   "at": 75.166,
+   "dur": 2.65
+  },
+  {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/556358e1-IMG_5141.mov",
+   "ss": 0.5,
+   "at": 84.818,
+   "dur": 1.8
+  }
+ ],
+ "shots": [
+  [
+   2.112,
+   1.08,
+   "soft"
+  ],
+  [
+   3.313,
+   1.0,
+   "soft"
+  ],
+  [
+   7.451,
+   1.08,
+   "soft"
+  ],
+  [
+   10.487,
+   1.0,
+   "soft"
+  ],
+  [
+   18.095,
+   1.08,
+   "soft"
+  ],
+  [
+   22.299,
+   1.0,
+   "soft"
+  ],
+  [
+   29.206,
+   1.08,
+   "soft"
+  ],
+  [
+   33.677,
+   1.0,
+   "soft"
+  ],
+  [
+   41.985,
+   1.08,
+   "soft"
+  ],
+  [
+   45.722,
+   1.0,
+   "soft"
+  ],
+  [
+   50.327,
+   1.08,
+   "soft"
+  ],
+  [
+   53.397,
+   1.0,
+   "soft"
+  ],
+  [
+   56.667,
+   1.08,
+   "soft"
+  ],
+  [
+   64.374,
+   1.0,
+   "soft"
+  ],
+  [
+   66.577,
+   1.08,
+   "soft"
+  ],
+  [
+   77.888,
+   1.0,
+   "soft"
+  ],
+  [
+   81.024,
+   1.08,
+   "soft"
+  ],
+  [
+   84.828,
+   1.0,
+   "soft"
+  ],
+  [
+   86.63,
+   1.08,
+   "soft"
+  ]
+ ],
+ "titles": [
+  {
+   "from": 3.353,
+   "to": 5.253,
+   "cy": 980,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "no Natal Solidário,"
+    ],
+    [
+     "g",
+     "38 anos, Andreza?"
+    ]
+   ]
+  },
+  {
+   "from": 5.253,
+   "to": 7.353,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "38 anos"
+    ],
+    [
+     "g",
+     "deste evento"
+    ]
+   ]
+  },
+  {
+   "from": 7.491,
+   "to": 8.491,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "quantas"
+    ],
+    [
+     "g",
+     "crianças?"
+    ]
+   ]
+  },
+  {
+   "from": 10.527,
+   "to": 12.277,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e aí, dona Sônia,"
+    ],
+    [
+     "g",
+     "como é que foi?"
+    ]
+   ]
+  },
+  {
+   "from": 12.277,
+   "to": 14.577,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "eu não tenho nem"
+    ],
+    [
+     "g",
+     "o que falar"
+    ]
+   ]
+  },
+  {
+   "from": 14.577,
+   "to": 18.027,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "essa festa para mim é o meu Natal,"
+    ],
+    [
+     "g",
+     "é a minha vida, é tudo"
+    ]
+   ]
+  },
+  {
+   "from": 18.135,
+   "to": 20.235,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "sem eu fazer esse Natal,"
+    ],
+    [
+     "g",
+     "para mim não existe Natal"
+    ]
+   ]
+  },
+  {
+   "from": 20.235,
+   "to": 22.185,
+   "cy": 980,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "não existe"
+    ],
+    [
+     "g",
+     "ano novo"
+    ]
+   ]
+  },
+  {
+   "from": 22.339,
+   "to": 24.989,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "ajudar as pessoas"
+    ],
+    [
+     "g",
+     "faz bem, né?"
+    ]
+   ]
+  },
+  {
+   "from": 25.189,
+   "to": 27.389,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e como faz,"
+    ],
+    [
+     "g",
+     "Deus sabe"
+    ]
+   ]
+  },
+  {
+   "from": 27.389,
+   "to": 29.139,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "tá feliz?"
+    ],
+    [
+     "g",
+     "muito!"
+    ]
+   ]
+  },
+  {
+   "from": 29.246,
+   "to": 31.346,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "então, obrigada"
+    ],
+    [
+     "g",
+     "pela sua ajuda"
+    ]
+   ]
+  },
+  {
+   "from": 31.546,
+   "to": 33.596,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "por tudo que o senhor"
+    ],
+    [
+     "g",
+     "faz pela gente"
+    ]
+   ]
+  },
+  {
+   "from": 33.667,
+   "to": 35.557,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "é o senhor"
+    ],
+    [
+     "g",
+     "mesmo"
+    ]
+   ]
+  },
+  {
+   "from": 35.557,
+   "to": 37.557,
+   "cy": 1136,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "é o Senhor que está"
+    ],
+    [
+     "g",
+     "no céu"
+    ]
+   ]
+  },
+  {
+   "from": 37.557,
+   "to": 39.357,
+   "cy": 999,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e o senhor ajudando"
+    ],
+    [
+     "g",
+     "aqui na terra"
+    ]
+   ]
+  },
+  {
+   "from": 39.607,
+   "to": 41.907,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e aí, Andreza,"
+    ],
+    [
+     "g",
+     "como é que foi?"
+    ]
+   ]
+  },
+  {
+   "from": 42.025,
+   "to": 43.775,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "graças a Deus"
+    ],
+    [
+     "g",
+     "a gente conseguiu"
+    ]
+   ]
+  },
+  {
+   "from": 43.775,
+   "to": 45.625,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "a cada ano a gente está"
+    ],
+    [
+     "g",
+     "atendendo mais crianças"
+    ]
+   ]
+  },
+  {
+   "from": 45.762,
+   "to": 48.112,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "a nossa ideia mesmo,"
+    ],
+    [
+     "g",
+     "Bispo"
+    ]
+   ]
+  },
+  {
+   "from": 48.612,
+   "to": 50.262,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "é crescer mais, porque a"
+    ],
+    [
+     "g",
+     "gente tem uma comunidade"
+    ]
+   ]
+  },
+  {
+   "from": 50.367,
+   "to": 53.317,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "que tem cerca de"
+    ],
+    [
+     "g",
+     "503 barracos"
+    ]
+   ]
+  },
+  {
+   "from": 53.437,
+   "to": 56.587,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e as menores famílias"
+    ],
+    [
+     "g",
+     "são de 5 pessoas"
+    ]
+   ]
+  },
+  {
+   "from": 56.707,
+   "to": 58.857,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "então, 300 crianças hoje"
+    ],
+    [
+     "g",
+     "ainda não estão nem perto"
+    ]
+   ]
+  },
+  {
+   "from": 58.857,
+   "to": 62.307,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "do que a gente quer"
+    ],
+    [
+     "g",
+     "alcançar e ir pra frente"
+    ]
+   ]
+  },
+  {
+   "from": 63.007,
+   "to": 64.307,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e eu conto com"
+    ],
+    [
+     "g",
+     "o seu apoio"
+    ]
+   ]
+  },
+  {
+   "from": 64.414,
+   "to": 66.514,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "Deus continue"
+    ],
+    [
+     "g",
+     "te abençoando"
+    ]
+   ]
+  },
+  {
+   "from": 66.617,
+   "to": 69.367,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "a senhora também, dona Sônia,"
+    ],
+    [
+     "g",
+     "a Associação"
+    ]
+   ]
+  },
+  {
+   "from": 69.617,
+   "to": 73.617,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "Comunitária Nova Esperança,"
+    ],
+    [
+     "g",
+     "dos moradores aqui do"
+    ]
+   ]
+  },
+  {
+   "from": 73.617,
+   "to": 74.916,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "Jardim"
+    ],
+    [
+     "g",
+     "Ganhembu"
+    ]
+   ]
+  },
+  {
+   "from": 75.216,
+   "to": 77.817,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e todos os colaboradores"
+    ],
+    [
+     "g",
+     "que estão aí participando"
+    ]
+   ]
+  },
+  {
+   "from": 77.928,
+   "to": 79.528,
+   "cy": 980,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "continue contando"
+    ],
+    [
+     "g",
+     "com a gente"
+    ]
+   ]
+  },
+  {
+   "from": 79.528,
+   "to": 80.928,
+   "cy": 980,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "com esse vereador"
+    ],
+    [
+     "g",
+     "Sansão Pereira"
+    ]
+   ]
+  },
+  {
+   "from": 81.064,
+   "to": 82.964,
+   "cy": 1149,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "com certeza eu vou"
+    ],
+    [
+     "g",
+     "continuar contando"
+    ]
+   ]
+  },
+  {
+   "from": 82.964,
+   "to": 84.714,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "não tenho"
+    ],
+    [
+     "g",
+     "dúvida"
+    ]
+   ]
+  },
+  {
+   "from": 84.868,
+   "to": 86.568,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e com meus parceiros"
+    ],
+    [
+     "g",
+     "ali também"
+    ]
+   ]
+  },
+  {
+   "from": 0.0,
+   "to": 2.9,
+   "cy": 1300,
+   "ready": true,
+   "dark": true,
+   "lines": [
+    [
+     "s",
+     "há 38 anos"
+    ],
+    [
+     "o",
+     "Natal"
+    ],
+    [
+     "o",
+     "Solidário"
+    ],
+    [
+     "m",
+     "no Jardim Ganhembu"
+    ]
+   ]
+  },
+  {
+   "from": 8.59,
+   "to": 10.39,
+   "cy": 1400,
+   "lines": [
+    [
+     "s",
+     "esse ano,"
+    ],
+    [
+     "o",
+     "301"
+    ],
+    [
+     "m",
+     "crianças"
+    ]
+   ]
+  },
+  {
+   "from": 84.92,
+   "to": 88.72,
+   "cy": 760,
+   "lines": [
+    [
+     "m",
+     "parceiros de quem"
+    ],
+    [
+     "o",
+     "faz o bem"
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "lufs": -15
+ }
+}
