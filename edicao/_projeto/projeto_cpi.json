@@ -1,0 +1,8 @@
+{"name":"cpi","main":"montagem_cpi.mov","fps":"30/1","sharpen":0.15,
+ "shots":[[2.64,1.0,"flash"],[5.64,1.0,"soft"],[12.78,1.0,"flash"],[23.48,1.0,"flash"]],
+ "titles":[
+  {"ready":true,"dark":true,"to":2.5,"cy":1330,"lines":[["m","CPI dos"],["o","grandes"],["o","devedores"]]},
+  {"from":5.8,"to":9.3,"cy":1420,"lines":[["s","última reunião"],["g","do ano"]]},
+  {"from":12.9,"to":19.85,"cy":620,"lines":[["s","mais de"],["o","R$ 5,3 bi"],["m","arrecadados em 2026"]]},
+  {"from":23.6,"to":33.1,"cy":400,"lines":[["s","a CPI seguirá"],["g","em 2027"]]}],
+ "audio":{"lufs":-15}}

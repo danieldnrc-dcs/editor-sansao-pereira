@@ -54,3 +54,7 @@
 # Natal Solidário, fotos e vídeos da pasta do Drive (v1)
 
 - Pasta 16T7PevaMEYeQG3AXFb_ZSUGJSydT4-44: 169 HEIC, 65 fotos do WhatsApp, 4 vídeos (sem fala aproveitável). `conv_natal.py` converte as HEIC e gera as folhas de contato; `natal_fotos.py` monta (fotos com pan lateral, tudo mudo), priorizando grupos grandes, multidão em volta do Papai Noel e presentes. Não há foto da mesa de comida na pasta.
+
+# CPI dos Grandes Devedores, última reunião do ano (v1)
+
+- Vídeo já editado (Drive 12Ak7ge85hvINqLILZHDfeZUvhQGQpF1R, com trilha); só ganhou títulos em `projeto_cpi.json` (`main` = o próprio vídeo em ProRes). Títulos de 5,3 bi e 2027 ficam no alto (cy 620/400) para não cobrir a placa "Presidente".
