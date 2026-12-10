@@ -5,58 +5,70 @@
  "sharpen": 0.25,
  "broll": [
   {
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/4bcac8ca-IMG_5112.mov",
+   "ss": 0.0,
+   "at": 5.203,
+   "dur": 3.1
+  },
+  {
    "file": "/tmp/claude-0/s/952569266837/scratchpad/natal_dl/WhatsApp_Video_2026-12-06_at_07.21.40.mp4",
-   "ss": 2.0,
-   "at": 8.441,
-   "dur": 2.0
+   "ss": 1.0,
+   "at": 8.341,
+   "dur": 4.5
   },
   {
-   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/59751e30-IMG_5118.mov",
-   "ss": 0.5,
-   "at": 14.677,
-   "dur": 3.0
+   "file": "col/cA.mov",
+   "ss": 0,
+   "at": 13.777,
+   "dur": 4.0
   },
   {
-   "file": "/tmp/claude-0/s/952569266837/scratchpad/natal_dl/WhatsApp_Video_2026-12-06_at_07.21.44.mp4",
-   "ss": 0.5,
-   "at": 22.389,
-   "dur": 2.7
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/1cbe9a24-IMG_5110.mov",
+   "ss": 1.0,
+   "at": 22.439,
+   "dur": 4.0
   },
   {
-   "file": "/tmp/claude-0/s/952569266837/scratchpad/natal_dl/WhatsApp_Video_2026-12-06_at_07.21.38.mp4",
-   "ss": 2.0,
-   "at": 43.675,
-   "dur": 2.0
-  },
-  {
-   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/53b6eca7-IMG_5117.mov",
+   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/437843be-IMG_5114.mov",
    "ss": 0.3,
-   "at": 50.617,
-   "dur": 2.8
+   "at": 29.596,
+   "dur": 3.6
   },
   {
-   "file": "/tmp/claude-0/s/952569266837/scratchpad/natal_dl/WhatsApp_Video_2026-12-06_at_07.20.37.mp4",
-   "ss": 0.5,
-   "at": 57.057,
-   "dur": 3.2
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/natal_dl/WhatsApp_Video_2026-12-06_at_07.21.40.mp4",
+   "ss": 9.0,
+   "at": 42.575,
+   "dur": 4.3
+  },
+  {
+   "file": "col/cB.mov",
+   "ss": 0,
+   "at": 48.112,
+   "dur": 5.2
+  },
+  {
+   "file": "col/cC.mov",
+   "ss": 0,
+   "at": 56.857,
+   "dur": 6.5
   },
   {
    "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/2b565711-IMG_5123.mov",
-   "ss": 1.0,
-   "at": 69.567,
+   "ss": 0.8,
+   "at": 69.467,
+   "dur": 3.4
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/natal_dl/WhatsApp_Video_2026-12-06_at_07.21.44.mp4",
+   "ss": 0.3,
+   "at": 74.567,
    "dur": 3.3
   },
   {
-   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/398bc5e5-IMG_5121.mov",
-   "ss": 0.5,
-   "at": 75.166,
-   "dur": 2.65
-  },
-  {
-   "file": "/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/556358e1-IMG_5141.mov",
-   "ss": 0.5,
+   "file": "col/cD.mov",
+   "ss": 0,
    "at": 84.818,
-   "dur": 1.8
+   "dur": 4.4
   }
  ],
  "shots": [
@@ -176,7 +188,7 @@
   {
    "from": 5.253,
    "to": 7.353,
-   "cy": 1330,
+   "cy": 1400,
    "step": 0.1,
    "lines": [
     [
@@ -192,7 +204,7 @@
   {
    "from": 7.491,
    "to": 8.491,
-   "cy": 1120,
+   "cy": 1400,
    "step": 0.1,
    "lines": [
     [
@@ -208,7 +220,7 @@
   {
    "from": 10.527,
    "to": 12.277,
-   "cy": 1120,
+   "cy": 1400,
    "step": 0.1,
    "lines": [
     [
@@ -224,7 +236,7 @@
   {
    "from": 12.277,
    "to": 14.577,
-   "cy": 1120,
+   "cy": 1400,
    "step": 0.1,
    "lines": [
     [
@@ -304,7 +316,7 @@
   {
    "from": 25.189,
    "to": 27.389,
-   "cy": 1120,
+   "cy": 1400,
    "step": 0.1,
    "lines": [
     [
@@ -336,7 +348,7 @@
   {
    "from": 29.246,
    "to": 31.346,
-   "cy": 1330,
+   "cy": 1400,
    "step": 0.1,
    "lines": [
     [
@@ -352,7 +364,7 @@
   {
    "from": 31.546,
    "to": 33.596,
-   "cy": 1330,
+   "cy": 1400,
    "step": 0.1,
    "lines": [
     [
@@ -432,7 +444,7 @@
   {
    "from": 42.025,
    "to": 43.775,
-   "cy": 1120,
+   "cy": 1400,
    "step": 0.1,
    "lines": [
     [
@@ -464,7 +476,7 @@
   {
    "from": 45.762,
    "to": 48.112,
-   "cy": 1120,
+   "cy": 1400,
    "step": 0.1,
    "lines": [
     [
@@ -480,7 +492,7 @@
   {
    "from": 48.612,
    "to": 50.262,
-   "cy": 1120,
+   "cy": 1400,
    "step": 0.1,
    "lines": [
     [
@@ -560,7 +572,7 @@
   {
    "from": 63.007,
    "to": 64.307,
-   "cy": 1120,
+   "cy": 1400,
    "step": 0.1,
    "lines": [
     [
@@ -624,7 +636,7 @@
   {
    "from": 73.617,
    "to": 74.916,
-   "cy": 1330,
+   "cy": 1400,
    "step": 0.1,
    "lines": [
     [
@@ -778,9 +790,9 @@
    ]
   },
   {
-   "from": 84.92,
-   "to": 88.72,
-   "cy": 760,
+   "from": 86.62,
+   "to": 89.42,
+   "cy": 1560,
    "lines": [
     [
      "m",
