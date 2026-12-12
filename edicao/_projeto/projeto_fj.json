@@ -1,0 +1,435 @@
+{
+ "name": "forcajovem",
+ "main": "montagem_fj.mov",
+ "fps": "30/1",
+ "sharpen": 0.25,
+ "broll": [
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/f5_dl/IMG_5395.MOV",
+   "ss": 0.2,
+   "at": 2.2,
+   "dur": 2.2
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/f5_dl/IMG_5395.MOV",
+   "ss": 3.5,
+   "at": 12.767,
+   "dur": 4.2
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/f5_dl/IMG_5395.MOV",
+   "ss": 37.6,
+   "at": 23.3,
+   "dur": 3.4
+  }
+ ],
+ "shots": [
+  [
+   6.81,
+   1.08,
+   "soft"
+  ],
+  [
+   10.377,
+   1.0,
+   "soft"
+  ],
+  [
+   17.377,
+   1.08,
+   "soft"
+  ],
+  [
+   18.91,
+   1.0,
+   "soft"
+  ],
+  [
+   27.543,
+   1.08,
+   "soft"
+  ],
+  [
+   31.943,
+   1.0,
+   "soft"
+  ],
+  [
+   37.61,
+   1.08,
+   "soft"
+  ],
+  [
+   39.177,
+   1.0,
+   "soft"
+  ],
+  [
+   45.31,
+   1.08,
+   "soft"
+  ]
+ ],
+ "titles": [
+  {
+   "from": 3.8,
+   "to": 5.3,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "está aqui com o"
+    ],
+    [
+     "g",
+     "pastor Felipe"
+    ]
+   ]
+  },
+  {
+   "from": 5.4,
+   "to": 6.8,
+   "cy": 1158,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "está aqui com"
+    ],
+    [
+     "g",
+     "o Daniel"
+    ]
+   ]
+  },
+  {
+   "from": 6.83,
+   "to": 10.28,
+   "cy": 1289,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "já estivemos no"
+    ],
+    [
+     "g",
+     "jejum dos impossíveis"
+    ]
+   ]
+  },
+  {
+   "from": 10.377,
+   "to": 12.827,
+   "cy": 1155,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "depois estive ali na"
+    ],
+    [
+     "g",
+     "reunião dos grupos"
+    ]
+   ]
+  },
+  {
+   "from": 12.827,
+   "to": 15.227,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e agora, distraindo"
+    ],
+    [
+     "g",
+     "um pouquinho"
+    ]
+   ]
+  },
+  {
+   "from": 15.227,
+   "to": 17.277,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "porque é sábado, né?"
+    ],
+    [
+     "g",
+     "tem que aproveitar"
+    ]
+   ]
+  },
+  {
+   "from": 17.417,
+   "to": 18.817,
+   "cy": 1139,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e ganhando,"
+    ],
+    [
+     "g",
+     "né?"
+    ]
+   ]
+  },
+  {
+   "from": 18.93,
+   "to": 20.88,
+   "cy": 1188,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "sábado, daqui a pouquinho"
+    ],
+    [
+     "g",
+     "vou indo pra casa"
+    ]
+   ]
+  },
+  {
+   "from": 21.08,
+   "to": 23.38,
+   "cy": 1190,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "ficar com meus bichinhos,"
+    ],
+    [
+     "g",
+     "com a minha esposa"
+    ]
+   ]
+  },
+  {
+   "from": 23.38,
+   "to": 25.38,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "então hoje tem que"
+    ],
+    [
+     "g",
+     "dar uma relaxada"
+    ]
+   ]
+  },
+  {
+   "from": 25.38,
+   "to": 27.43,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "senão não aguenta todo dia,"
+    ],
+    [
+     "g",
+     "de segunda a segunda"
+    ]
+   ]
+  },
+  {
+   "from": 27.553,
+   "to": 29.753,
+   "cy": 1263,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "Deus abençoe o seu sábado,"
+    ],
+    [
+     "g",
+     "o seu domingo"
+    ]
+   ]
+  },
+  {
+   "from": 29.753,
+   "to": 31.853,
+   "cy": 1132,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "a sua"
+    ],
+    [
+     "g",
+     "família"
+    ]
+   ]
+  },
+  {
+   "from": 31.953,
+   "to": 33.253,
+   "cy": 1137,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "tudo de bom"
+    ],
+    [
+     "g",
+     "para vocês"
+    ]
+   ]
+  },
+  {
+   "from": 33.253,
+   "to": 36.453,
+   "cy": 1193,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "muita paz, saúde,"
+    ],
+    [
+     "g",
+     "prosperidade, sucesso"
+    ]
+   ]
+  },
+  {
+   "from": 36.453,
+   "to": 37.553,
+   "cy": 1225,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e fiquem"
+    ],
+    [
+     "g",
+     "abençoados"
+    ]
+   ]
+  },
+  {
+   "from": 37.63,
+   "to": 39.08,
+   "cy": 1242,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "neste"
+    ],
+    [
+     "g",
+     "sábado"
+    ]
+   ]
+  },
+  {
+   "from": 39.177,
+   "to": 40.327,
+   "cy": 1232,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e até"
+    ],
+    [
+     "g",
+     "amanhã"
+    ]
+   ]
+  },
+  {
+   "from": 40.327,
+   "to": 42.227,
+   "cy": 1180,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "buscando o Espírito Santo"
+    ],
+    [
+     "g",
+     "nesse propósito"
+    ]
+   ]
+  },
+  {
+   "from": 42.227,
+   "to": 45.227,
+   "cy": 1242,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "do Pai,"
+    ],
+    [
+     "g",
+     "dos herdeiros de Deus"
+    ]
+   ]
+  },
+  {
+   "from": 45.33,
+   "to": 48.43,
+   "cy": 1204,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "na Universal do Reino de Deus"
+    ],
+    [
+     "g",
+     "mais próxima da sua casa"
+    ]
+   ]
+  },
+  {
+   "from": 0.0,
+   "to": 2.5,
+   "cy": 1330,
+   "ready": true,
+   "dark": true,
+   "lines": [
+    [
+     "m",
+     "um sábado com a"
+    ],
+    [
+     "o",
+     "Força"
+    ],
+    [
+     "o",
+     "Jovem"
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "lufs": -15
+ }
+}
