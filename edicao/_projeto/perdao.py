@@ -15,7 +15,7 @@ def face_cy(a,b):
         g=cv2.cvtColor(fr,cv2.COLOR_BGR2GRAY); fs=[f for f in cas.detectMultiScale(g,1.1,5,minSize=(60,60)) if f[1]<900]
         if len(fs): x,y,w,h=max(fs,key=lambda f:f[2]*f[3]); ys.append(y+h+0.42*h+80)
     return int(min(max(sorted(ys)[len(ys)//2] if ys else 700,560),1000))
-TT=[{"from":a,"to":b,"cy":face_cy(a,b),"step":0.1,"lines":ln} for a,b,ln in CAPS]
+TT=[{"from":a,"to":b,"cy":980,"step":0.1,"lines":ln} for a,b,ln in CAPS]
 TT+=[{"from":0.0,"to":1.85,"cy":1330,"dark":True,"step":0.08,"lines":[["m","orai uns"],["o","pelos outros"]]},
      {"from":31.7,"to":34.3,"cy":1330,"dark":True,"step":0.12,"lines":[["m","o perdão"],["o","cura"]]},
      {"from":34.95,"to":38.3,"cy":1330,"dark":True,"step":0.12,"lines":[["m","o perdão"],["o","liberta"]]}]
