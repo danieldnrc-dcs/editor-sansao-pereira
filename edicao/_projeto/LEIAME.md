@@ -62,3 +62,4 @@
 - natal-solidario-ganhembu-feed-v2: natal_feed3.py (entrevista IMG_5140 com Andreza e Dona Sônia, sem mapa)
 - natal-solidario-ganhembu-feed-v3: natal_feed3.py + colagem.py (mais sobreposição, colagens em carrossel)
 - forca-jovem-sabado-domino-feed-v1: fj.py (IMG_5395, dominó na Força Jovem)
+- perdao-feed-legendado: perdao.py (legendas e títulos sobre a edição original, áudio original) + thumb_perdao.py

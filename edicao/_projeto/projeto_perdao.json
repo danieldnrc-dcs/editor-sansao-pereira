@@ -1,0 +1,254 @@
+{
+ "name": "perdao",
+ "main": "/tmp/claude-0/s/952569266837/scratchpad/perdao_dl/perdao.mp4",
+ "fps": "60000/1001",
+ "look": false,
+ "titles": [
+  {
+   "from": 2.09,
+   "to": 4.97,
+   "cy": 621,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "muitas são as pessoas que"
+    ],
+    [
+     "g",
+     "têm dentro de si"
+    ]
+   ]
+  },
+  {
+   "from": 5.17,
+   "to": 6.5,
+   "cy": 560,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "um"
+    ],
+    [
+     "g",
+     "ressentimento"
+    ]
+   ]
+  },
+  {
+   "from": 6.57,
+   "to": 7.5,
+   "cy": 560,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "um"
+    ],
+    [
+     "g",
+     "trauma"
+    ]
+   ]
+  },
+  {
+   "from": 7.61,
+   "to": 10.33,
+   "cy": 560,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "uma mágoa,"
+    ],
+    [
+     "g",
+     "nervosas"
+    ]
+   ]
+  },
+  {
+   "from": 10.53,
+   "to": 12.1,
+   "cy": 560,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "então você"
+    ],
+    [
+     "g",
+     "que sabe"
+    ]
+   ]
+  },
+  {
+   "from": 12.79,
+   "to": 15.6,
+   "cy": 560,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "que alguém tem alguma"
+    ],
+    [
+     "g",
+     "coisa contra você"
+    ]
+   ]
+  },
+  {
+   "from": 15.6,
+   "to": 18.55,
+   "cy": 560,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "ou você tem alguma"
+    ],
+    [
+     "g",
+     "coisa contra alguém"
+    ]
+   ]
+  },
+  {
+   "from": 19.21,
+   "to": 21.93,
+   "cy": 560,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "tem pessoas que aparecem"
+    ],
+    [
+     "g",
+     "manchas no corpo"
+    ]
+   ]
+  },
+  {
+   "from": 22.15,
+   "to": 24.4,
+   "cy": 560,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "tem pessoas que"
+    ],
+    [
+     "g",
+     "têm câncer"
+    ]
+   ]
+  },
+  {
+   "from": 24.4,
+   "to": 26.3,
+   "cy": 700,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "pessoas que ficam"
+    ],
+    [
+     "g",
+     "depressivas"
+    ]
+   ]
+  },
+  {
+   "from": 26.59,
+   "to": 29.57,
+   "cy": 560,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "ansiosas,"
+    ],
+    [
+     "g",
+     "tudo por causa"
+    ]
+   ]
+  },
+  {
+   "from": 29.73,
+   "to": 31.7,
+   "cy": 700,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "por causa desse"
+    ],
+    [
+     "g",
+     "tipo de sentimento"
+    ]
+   ]
+  },
+  {
+   "from": 0.0,
+   "to": 1.85,
+   "cy": 1330,
+   "dark": true,
+   "step": 0.08,
+   "lines": [
+    [
+     "m",
+     "orai uns"
+    ],
+    [
+     "o",
+     "pelos outros"
+    ]
+   ]
+  },
+  {
+   "from": 31.7,
+   "to": 34.3,
+   "cy": 1330,
+   "dark": true,
+   "step": 0.12,
+   "lines": [
+    [
+     "m",
+     "o perdão"
+    ],
+    [
+     "o",
+     "cura"
+    ]
+   ]
+  },
+  {
+   "from": 34.95,
+   "to": 38.3,
+   "cy": 1330,
+   "dark": true,
+   "step": 0.12,
+   "lines": [
+    [
+     "m",
+     "o perdão"
+    ],
+    [
+     "o",
+     "liberta"
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "lufs": -14
+ }
+}
