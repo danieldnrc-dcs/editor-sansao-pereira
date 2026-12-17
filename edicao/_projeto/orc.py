@@ -3,13 +3,10 @@ SRC='/root/.claude/uploads/b27a2940-9f87-5314-a7bf-b1552c711212/8c717dfa-6d99b02
 def C(a,b,s,g): return (a,b,[["s",s],["g",g]])
 S=[(0.2,5.0,[C(2.45,4.95,"acabou agora a votação","do orçamento")]),
    (5.55,10.75,[C(5.6,6.95,"o orçamento","de 2027"),(7.05,10.7,[["o","R$ 147 bi"],["m","em favor de São Paulo"]])]),
-   (10.78,20.8,[C(10.8,12.2,"para investir","na saúde"),C(12.2,14.2,"para investir","na educação"),C(14.2,15.5,"na","infraestrutura"),C(15.5,16.7,"para cuidar","das pessoas"),
-                C(16.7,18.2,"mais dignidade","para você"),C(18.2,19.8,"e para toda","a sua família"),C(19.8,20.78,"duas","horas e")]),
-   (21.4,23.15,[C(21.45,22.4,"dois","minutos"),C(22.4,23.12,"aqui na","cidade")]),
-   (24.55,30.1,[C(24.6,26.3,"de São Paulo,","aqui na Câmara"),C(26.4,30.05,"acabamos agora","a votação")]),
-   (30.4,33.7,[C(30.45,32.3,"conte sempre com este","amigo vereador"),C(32.3,33.65,"Sansão","Pereira")]),
-   (34.25,34.98,[C(34.3,34.95,"forte","abraço")]),
-   (35.55,37.1,[C(35.6,37.0,"Deus abençoe","a todos")])]
+   (10.78,30.1,[C(10.8,12.2,"para investir","na saúde"),C(12.2,14.2,"para investir","na educação"),C(14.2,15.5,"na","infraestrutura"),C(15.5,16.7,"para cuidar","das pessoas"),
+                C(16.7,18.2,"mais dignidade","para você"),C(18.2,19.8,"e para toda","a sua família"),C(19.8,22.4,"duas horas e","dois minutos"),C(22.4,23.4,"aqui na","cidade"),
+                C(24.6,26.3,"de São Paulo,","aqui na Câmara"),C(26.4,30.05,"acabamos agora","a votação")]),
+   (30.4,37.1,[C(30.45,32.3,"conte sempre com este","amigo vereador"),C(32.3,33.65,"Sansão","Pereira"),C(34.3,34.95,"forte","abraço"),C(35.6,37.0,"Deus abençoe","a todos")])]
 cas=cv2.CascadeClassifier(cv2.data.haarcascades+'haarcascade_frontalface_default.xml')
 def face_cy(t):
     subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-ss',f'{t:.2f}','-i',SRC,'-frames:v','1','-vf','scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920','c23/f.jpg'])
