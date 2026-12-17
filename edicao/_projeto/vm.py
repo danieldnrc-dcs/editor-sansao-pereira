@@ -25,8 +25,15 @@ CAPS=[(0.9,4.0,"olá, pastor Isaac! Deus ilumine e abençoe o senhor"),(4.7,7.95
  (30.9,33.6,"e quero pedir a todo o povo, todos os grupos"),(33.6,36.7,"que convidem familiares, pessoas afastadas"),(37.05,40.2,"pessoas novas, pessoas que querem ter uma experiência com Deus"),
  (40.6,42.1,"pessoas que querem se tornar filhos"),(42.35,45.3,"e aqueles que são filhos e querem tomar posse da herança de Deus"),(45.3,49.4,"estaremos nesses domingos, às 9h30 da manhã, juntos"),
  (49.75,51.3,"forte abraço para todos"),(51.55,53.05,"e até domingo!")]
-HI=[(0.95,4.3,"Bispo","Sansão\nPereira"),(4.9,7.9,"para o povo de","Vila\nMarieta"),(13.9,18.8,"domingo da","novena do\nPai-Nosso"),(22.2,26.8,"propósito dos","herdeiros\nde Deus"),(33.7,40.1,"convide","familiares\ne amigos"),(45.5,49.4,"domingo","9h30")]
+HI=[(4.9,7.9,"para o povo de","Vila\nMarieta"),(13.9,18.8,"domingo da","novena do\nPai-Nosso"),(22.2,26.8,"propósito dos","herdeiros\nde Deus"),(33.7,40.1,"convide","familiares\ne amigos"),(45.5,49.4,"domingo","9h30")]
+def lower():
+    im=Image.new('RGBA',(1920,1080),(0,0,0,0)); d=ImageDraw.Draw(im)
+    d.rounded_rectangle((100,762,107,856),3,fill=LIME+(255,))
+    d.text((130,794),"Bispo",font=font(40,'SemiBold'),fill=(255,255,255,255),anchor='ls')
+    d.text((128,852),"Sansão Pereira",font=font(64,'Bold'),fill=(255,255,255,255),anchor='ls')
+    return shadow(im,12,0.75)
 ins=[]
+lower().save('vm/lt.png'); ins.append(('vm/lt.png',0.0,11.0,0.3))
 for k,(a,b,t) in enumerate(CAPS): p=f'vm/c{k:02d}.png'; cap(t).save(p); ins.append((p,a-T0,b-T0,0.10))
 for k,(a,b,s,g) in enumerate(HI): p=f'vm/h{k:02d}.png'; hi(s,g).save(p); ins.append((p,a-T0,b-T0,0.25))
 D=T1-T0; args=['-ss',str(T0),'-t',f'{D:.3f}','-i',SRC]; ch='[0:v]fps=30,eq=contrast=1.05:saturation=1.08,unsharp=5:5:0.35,format=yuv420p[v0]'; cur='v0'
