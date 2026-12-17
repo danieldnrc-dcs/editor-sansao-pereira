@@ -1,0 +1,357 @@
+{
+ "name": "orcamento",
+ "main": "montagem_orc.mov",
+ "fps": "30/1",
+ "sharpen": 0.35,
+ "shots": [
+  [
+   4.843,
+   1.07,
+   "soft"
+  ],
+  [
+   10.11,
+   1.0,
+   "soft"
+  ],
+  [
+   20.21,
+   1.07,
+   "soft"
+  ],
+  [
+   21.977,
+   1.0,
+   "soft"
+  ],
+  [
+   27.577,
+   1.07,
+   "soft"
+  ],
+  [
+   30.943,
+   1.0,
+   "soft"
+  ],
+  [
+   31.71,
+   1.07,
+   "soft"
+  ]
+ ],
+ "titles": [
+  {
+   "from": 2.25,
+   "to": 4.75,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "acabou agora a votação"
+    ],
+    [
+     "g",
+     "do orçamento"
+    ]
+   ]
+  },
+  {
+   "from": 4.883,
+   "to": 6.233,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "o orçamento"
+    ],
+    [
+     "g",
+     "de 2027"
+    ]
+   ]
+  },
+  {
+   "from": 6.333,
+   "to": 9.983,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "o",
+     "R$ 147 bi"
+    ],
+    [
+     "m",
+     "em favor de São Paulo"
+    ]
+   ]
+  },
+  {
+   "from": 10.12,
+   "to": 11.52,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "para investir"
+    ],
+    [
+     "g",
+     "na saúde"
+    ]
+   ]
+  },
+  {
+   "from": 11.52,
+   "to": 13.52,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "para investir"
+    ],
+    [
+     "g",
+     "na educação"
+    ]
+   ]
+  },
+  {
+   "from": 13.52,
+   "to": 14.82,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "na"
+    ],
+    [
+     "g",
+     "infraestrutura"
+    ]
+   ]
+  },
+  {
+   "from": 14.82,
+   "to": 16.02,
+   "cy": 1420,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "para cuidar"
+    ],
+    [
+     "g",
+     "das pessoas"
+    ]
+   ]
+  },
+  {
+   "from": 16.02,
+   "to": 17.52,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "mais dignidade"
+    ],
+    [
+     "g",
+     "para você"
+    ]
+   ]
+  },
+  {
+   "from": 17.52,
+   "to": 19.12,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e para toda"
+    ],
+    [
+     "g",
+     "a sua família"
+    ]
+   ]
+  },
+  {
+   "from": 19.12,
+   "to": 20.1,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "duas"
+    ],
+    [
+     "g",
+     "horas e"
+    ]
+   ]
+  },
+  {
+   "from": 20.25,
+   "to": 21.2,
+   "cy": 1420,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "dois"
+    ],
+    [
+     "g",
+     "minutos"
+    ]
+   ]
+  },
+  {
+   "from": 21.2,
+   "to": 21.92,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "aqui na"
+    ],
+    [
+     "g",
+     "cidade"
+    ]
+   ]
+  },
+  {
+   "from": 22.017,
+   "to": 23.717,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "de São Paulo,"
+    ],
+    [
+     "g",
+     "aqui na Câmara"
+    ]
+   ]
+  },
+  {
+   "from": 23.817,
+   "to": 27.467,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "acabamos agora"
+    ],
+    [
+     "g",
+     "a votação"
+    ]
+   ]
+  },
+  {
+   "from": 27.617,
+   "to": 29.467,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "conte sempre com este"
+    ],
+    [
+     "g",
+     "amigo vereador"
+    ]
+   ]
+  },
+  {
+   "from": 29.467,
+   "to": 30.817,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "Sansão"
+    ],
+    [
+     "g",
+     "Pereira"
+    ]
+   ]
+  },
+  {
+   "from": 30.983,
+   "to": 31.633,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "forte"
+    ],
+    [
+     "g",
+     "abraço"
+    ]
+   ]
+  },
+  {
+   "from": 31.75,
+   "to": 33.15,
+   "cy": 1540,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "Deus abençoe"
+    ],
+    [
+     "g",
+     "a todos"
+    ]
+   ]
+  },
+  {
+   "from": 0.0,
+   "to": 2.2,
+   "cy": 1500,
+   "ready": true,
+   "dark": true,
+   "lines": [
+    [
+     "m",
+     "2h02 da manhã"
+    ],
+    [
+     "o",
+     "Orçamento"
+    ],
+    [
+     "o",
+     "2027"
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "lufs": -15
+ }
+}

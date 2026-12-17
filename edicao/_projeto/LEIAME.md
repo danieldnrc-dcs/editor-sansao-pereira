@@ -63,3 +63,4 @@
 - natal-solidario-ganhembu-feed-v3: natal_feed3.py + colagem.py (mais sobreposição, colagens em carrossel)
 - forca-jovem-sabado-domino-feed-v1: fj.py (IMG_5395, dominó na Força Jovem)
 - perdao-feed-legendado: perdao.py (legendas e títulos sobre a edição original, áudio original) + thumb_perdao.py
+- orcamento-2027-votacao-feed-v1: orc.py (selfie no plenário após a votação do orçamento)
