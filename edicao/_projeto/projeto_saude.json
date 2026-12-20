@@ -1,0 +1,512 @@
+{
+ "name": "saude",
+ "main": "montagem_saude.mov",
+ "fps": "30/1",
+ "sharpen": 0.3,
+ "broll": [
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_5985.MOV",
+   "ss": 0.3,
+   "at": 0.0,
+   "dur": 1.5
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_5987.MOV",
+   "ss": 0.5,
+   "at": 1.5,
+   "dur": 1.5
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_5990.MOV",
+   "ss": 0.5,
+   "at": 3.0,
+   "dur": 2.2
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_5996.MOV",
+   "ss": 0.3,
+   "at": 5.2,
+   "dur": 1.2
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_5995.MOV",
+   "ss": 0.5,
+   "at": 6.4,
+   "dur": 1.3
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_5989.MOV",
+   "ss": 1.0,
+   "at": 7.7,
+   "dur": 2.0
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_6004.MOV",
+   "ss": 0.5,
+   "at": 9.7,
+   "dur": 1.8
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_5997.MOV",
+   "ss": 2.0,
+   "at": 11.5,
+   "dur": 2.0
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_5988.MOV",
+   "ss": 0.3,
+   "at": 13.5,
+   "dur": 2.2
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_5991.MOV",
+   "ss": 0.5,
+   "at": 15.7,
+   "dur": 1.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_5994.MOV",
+   "ss": 0.5,
+   "at": 24.3,
+   "dur": 1.5
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_5992.MOV",
+   "ss": 0.5,
+   "at": 25.8,
+   "dur": 1.7
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_5999.MOV",
+   "ss": 0.2,
+   "at": 29.8,
+   "dur": 1.5
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_6001.MOV",
+   "ss": 0.5,
+   "at": 31.3,
+   "dur": 1.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_6002.MOV",
+   "ss": 0.5,
+   "at": 32.9,
+   "dur": 1.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_5998.MOV",
+   "ss": 0.5,
+   "at": 38.1,
+   "dur": 2.0
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_6006.MOV",
+   "ss": 0.3,
+   "at": 40.1,
+   "dur": 1.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_6007.MOV",
+   "ss": 0.5,
+   "at": 41.7,
+   "dur": 1.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_6008.MOV",
+   "ss": 0.5,
+   "at": 43.3,
+   "dur": 1.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_6005.MOV",
+   "ss": 0.3,
+   "at": 44.9,
+   "dur": 1.5
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/es_dl/IMG_5997.MOV",
+   "ss": 0.0,
+   "at": 46.4,
+   "dur": 1.9
+  }
+ ],
+ "titles": [
+  {
+   "from": 3.1,
+   "to": 5.1,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "para esse grupo aqui:"
+    ],
+    [
+     "g",
+     "GSU"
+    ]
+   ]
+  },
+  {
+   "from": 5.2,
+   "to": 7.6,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "Grupo da Saúde"
+    ],
+    [
+     "g",
+     "Universal"
+    ]
+   ]
+  },
+  {
+   "from": 9.2,
+   "to": 10.4,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "eu tenho"
+    ],
+    [
+     "g",
+     "certeza"
+    ]
+   ]
+  },
+  {
+   "from": 10.4,
+   "to": 13.4,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "que Deus abençoa"
+    ],
+    [
+     "g",
+     "vocês"
+    ]
+   ]
+  },
+  {
+   "from": 13.6,
+   "to": 15.6,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "porque o"
+    ],
+    [
+     "g",
+     "Senhor Jesus"
+    ]
+   ]
+  },
+  {
+   "from": 15.7,
+   "to": 17.2,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "ia até"
+    ],
+    [
+     "g",
+     "os doentes"
+    ]
+   ]
+  },
+  {
+   "from": 17.3,
+   "to": 19.0,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "vocês estão"
+    ],
+    [
+     "g",
+     "fazendo"
+    ]
+   ]
+  },
+  {
+   "from": 19.0,
+   "to": 20.6,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "o que Ele"
+    ],
+    [
+     "g",
+     "fazia"
+    ]
+   ]
+  },
+  {
+   "from": 20.6,
+   "to": 22.3,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "o que Ele faz"
+    ],
+    [
+     "g",
+     "através de vocês"
+    ]
+   ]
+  },
+  {
+   "from": 22.4,
+   "to": 24.2,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "ia até"
+    ],
+    [
+     "g",
+     "os doentes"
+    ]
+   ]
+  },
+  {
+   "from": 24.3,
+   "to": 25.8,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "ia até"
+    ],
+    [
+     "g",
+     "os aflitos"
+    ]
+   ]
+  },
+  {
+   "from": 25.8,
+   "to": 27.4,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "ia até os"
+    ],
+    [
+     "g",
+     "necessitados"
+    ]
+   ]
+  },
+  {
+   "from": 27.5,
+   "to": 29.7,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e dava"
+    ],
+    [
+     "g",
+     "uma palavra"
+    ]
+   ]
+  },
+  {
+   "from": 29.8,
+   "to": 32.4,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e essa palavra fazia"
+    ],
+    [
+     "g",
+     "o milagre acontecer"
+    ]
+   ]
+  },
+  {
+   "from": 34.5,
+   "to": 36.2,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e essa palavra"
+    ],
+    [
+     "g",
+     "despertava fé"
+    ]
+   ]
+  },
+  {
+   "from": 36.3,
+   "to": 38.0,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "é o que vocês"
+    ],
+    [
+     "g",
+     "têm feito"
+    ]
+   ]
+  },
+  {
+   "from": 38.1,
+   "to": 39.9,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "Deus abençoe"
+    ],
+    [
+     "g",
+     "vocês"
+    ]
+   ]
+  },
+  {
+   "from": 40.0,
+   "to": 41.6,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "de uma maneira"
+    ],
+    [
+     "g",
+     "extraordinária"
+    ]
+   ]
+  },
+  {
+   "from": 41.7,
+   "to": 43.8,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "gloriosa,"
+    ],
+    [
+     "g",
+     "grandiosa"
+    ]
+   ]
+  },
+  {
+   "from": 43.9,
+   "to": 45.3,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "g",
+     "portentosa"
+    ]
+   ]
+  },
+  {
+   "from": 45.4,
+   "to": 46.4,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "a"
+    ],
+    [
+     "g",
+     "vocês"
+    ]
+   ]
+  },
+  {
+   "from": 46.5,
+   "to": 48.9,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e todos os"
+    ],
+    [
+     "g",
+     "seus familiares"
+    ]
+   ]
+  },
+  {
+   "from": 0.0,
+   "to": 3.0,
+   "cy": 1330,
+   "ready": true,
+   "dark": true,
+   "lines": [
+    [
+     "m",
+     "Encontro do"
+    ],
+    [
+     "o",
+     "Grupo da"
+    ],
+    [
+     "o",
+     "Saúde"
+    ],
+    [
+     "m",
+     "Universal"
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "lufs": -15
+ }
+}
