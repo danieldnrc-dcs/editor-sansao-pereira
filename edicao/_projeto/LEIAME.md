@@ -67,3 +67,4 @@
 - convite-vila-marieta-novena-horizontal-v1: vm.py (horizontal, legenda simples embaixo + destaques)
 - vm2.py — Domingo dos Herdeiros de Deus (Vila Marieta), stories 60 s, câmera lenta + transições de luz, sem trilha
 - virada.py — Virada Solidária São Mateus, stories da chegada e arrumação das cadeiras (som ambiente, sem trilha)
+- virada_feed.py + projeto_virada.json — Virada Solidária São Mateus, feed 75 s (fala do Bispo + líder comunitário, flash de abertura, 42 coberturas)

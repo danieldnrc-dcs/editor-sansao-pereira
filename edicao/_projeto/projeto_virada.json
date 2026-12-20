@@ -1,0 +1,900 @@
+{
+ "name": "viradafeed",
+ "main": "montagem_virada.mov",
+ "fps": "30/1",
+ "sharpen": 0.3,
+ "broll": [
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5819.MOV",
+   "ss": 6.5,
+   "at": 0.0,
+   "dur": 0.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5823.MOV",
+   "ss": 5.5,
+   "at": 0.6,
+   "dur": 0.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5830.MOV",
+   "ss": 2.0,
+   "at": 1.2,
+   "dur": 0.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5921.MOV",
+   "ss": 1.8,
+   "at": 1.8,
+   "dur": 0.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5917.MOV",
+   "ss": 1.0,
+   "at": 2.4,
+   "dur": 0.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5863.MOV",
+   "ss": 1.2,
+   "at": 3.0,
+   "dur": 0.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5857.MOV",
+   "ss": 1.5,
+   "at": 3.6,
+   "dur": 0.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5852.MOV",
+   "ss": 5.5,
+   "at": 4.2,
+   "dur": 0.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5806.MOV",
+   "ss": 2.0,
+   "at": 4.8,
+   "dur": 0.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5923.MOV",
+   "ss": 3.0,
+   "at": 5.4,
+   "dur": 0.6
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5839.MOV",
+   "ss": 1.5,
+   "at": 9.0,
+   "dur": 1.3
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5843.MOV",
+   "ss": 1.0,
+   "at": 10.3,
+   "dur": 1.3
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5838.MOV",
+   "ss": 0.8,
+   "at": 11.6,
+   "dur": 1.15
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5801.MOV",
+   "ss": 1.0,
+   "at": 15.0,
+   "dur": 1.1
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5802.MOV",
+   "ss": 0.8,
+   "at": 16.1,
+   "dur": 1.1
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5809.MOV",
+   "ss": 0.5,
+   "at": 17.2,
+   "dur": 1.0
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5811.MOV",
+   "ss": 1.0,
+   "at": 18.2,
+   "dur": 1.0
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5855.MOV",
+   "ss": 1.0,
+   "at": 19.2,
+   "dur": 1.5
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5898.MOV",
+   "ss": 1.0,
+   "at": 20.7,
+   "dur": 1.7
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5867.MOV",
+   "ss": 1.0,
+   "at": 24.1,
+   "dur": 1.1
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5870.MOV",
+   "ss": 1.0,
+   "at": 25.2,
+   "dur": 1.1
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5860.MOV",
+   "ss": 1.0,
+   "at": 26.3,
+   "dur": 1.8
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5854.MOV",
+   "ss": 1.0,
+   "at": 28.1,
+   "dur": 1.5
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5837.MOV",
+   "ss": 0.3,
+   "at": 30.9,
+   "dur": 2.3
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5895.MOV",
+   "ss": 0.5,
+   "at": 33.2,
+   "dur": 1.48
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5900.MOV",
+   "ss": 0.5,
+   "at": 35.9,
+   "dur": 1.0
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5892.MOV",
+   "ss": 1.5,
+   "at": 36.9,
+   "dur": 1.1
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5914.MOV",
+   "ss": 0.1,
+   "at": 38.0,
+   "dur": 1.4
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5915.MOV",
+   "ss": 0.5,
+   "at": 39.4,
+   "dur": 1.48
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5889.MOV",
+   "ss": 2.0,
+   "at": 44.9,
+   "dur": 1.35
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5890.MOV",
+   "ss": 0.8,
+   "at": 46.25,
+   "dur": 1.35
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5893.MOV",
+   "ss": 1.0,
+   "at": 50.0,
+   "dur": 1.4
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5894.MOV",
+   "ss": 2.0,
+   "at": 51.4,
+   "dur": 1.4
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5913.MOV",
+   "ss": 2.5,
+   "at": 52.8,
+   "dur": 1.4
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5911.MOV",
+   "ss": 0.8,
+   "at": 54.2,
+   "dur": 1.4
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5846.MOV",
+   "ss": 1.5,
+   "at": 57.8,
+   "dur": 1.4
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5882.MOV",
+   "ss": 1.0,
+   "at": 59.2,
+   "dur": 1.4
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl2/IMG_5888.MOV",
+   "ss": 1.5,
+   "at": 60.6,
+   "dur": 1.4
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5822.MOV",
+   "ss": 0.3,
+   "at": 67.2,
+   "dur": 1.5
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5807.MOV",
+   "ss": 1.5,
+   "at": 68.7,
+   "dur": 1.5
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5845.MOV",
+   "ss": 0.5,
+   "at": 70.2,
+   "dur": 1.5
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/vs_dl/IMG_5808.MOV",
+   "ss": 0.8,
+   "at": 71.7,
+   "dur": 1.5
+  }
+ ],
+ "shots": [
+  [
+   12.777,
+   1.07,
+   "soft"
+  ],
+  [
+   34.743,
+   1.0,
+   "soft"
+  ],
+  [
+   40.943,
+   1.07,
+   "soft"
+  ],
+  [
+   64.077,
+   1.0,
+   "soft"
+  ]
+ ],
+ "titles": [
+  {
+   "from": 5.1,
+   "to": 7.3,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "da Unisocial,"
+    ],
+    [
+     "g",
+     "da EVG"
+    ]
+   ]
+  },
+  {
+   "from": 7.35,
+   "to": 8.6,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "diversos"
+    ],
+    [
+     "g",
+     "grupos"
+    ]
+   ]
+  },
+  {
+   "from": 8.6,
+   "to": 10.9,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "quero parabenizar"
+    ],
+    [
+     "g",
+     "a todos aqueles"
+    ]
+   ]
+  },
+  {
+   "from": 10.9,
+   "to": 12.7,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "que estão"
+    ],
+    [
+     "g",
+     "ajudando"
+    ]
+   ]
+  },
+  {
+   "from": 12.797,
+   "to": 14.947,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "os"
+    ],
+    [
+     "g",
+     "voluntários"
+    ]
+   ]
+  },
+  {
+   "from": 14.997,
+   "to": 17.197,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "que estão unidos"
+    ],
+    [
+     "g",
+     "em trazer"
+    ]
+   ]
+  },
+  {
+   "from": 17.247,
+   "to": 19.247,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "não somente"
+    ],
+    [
+     "g",
+     "uma ceia"
+    ]
+   ]
+  },
+  {
+   "from": 19.297,
+   "to": 20.747,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "não somente o"
+    ],
+    [
+     "g",
+     "alimento físico"
+    ]
+   ]
+  },
+  {
+   "from": 20.747,
+   "to": 22.347,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "mas também o"
+    ],
+    [
+     "g",
+     "alimento espiritual"
+    ]
+   ]
+  },
+  {
+   "from": 24.147,
+   "to": 26.347,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "quem está"
+    ],
+    [
+     "g",
+     "tirando pressão"
+    ]
+   ]
+  },
+  {
+   "from": 26.447,
+   "to": 28.147,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "vendo a questão"
+    ],
+    [
+     "g",
+     "da glicose"
+    ]
+   ]
+  },
+  {
+   "from": 28.147,
+   "to": 29.647,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "a parte"
+    ],
+    [
+     "g",
+     "de saúde"
+    ]
+   ]
+  },
+  {
+   "from": 29.647,
+   "to": 30.947,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "corte de"
+    ],
+    [
+     "g",
+     "cabelo"
+    ]
+   ]
+  },
+  {
+   "from": 30.997,
+   "to": 33.247,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e preparando"
+    ],
+    [
+     "g",
+     "alimentação"
+    ]
+   ]
+  },
+  {
+   "from": 33.247,
+   "to": 34.647,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "para aqueles"
+    ],
+    [
+     "g",
+     "que necessitam"
+    ]
+   ]
+  },
+  {
+   "from": 34.783,
+   "to": 35.983,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "daqui a"
+    ],
+    [
+     "g",
+     "pouquinho"
+    ]
+   ]
+  },
+  {
+   "from": 36.033,
+   "to": 38.083,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "uma oração,"
+    ],
+    [
+     "g",
+     "uma palavra de fé"
+    ]
+   ]
+  },
+  {
+   "from": 38.133,
+   "to": 40.883,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "para trazer ânimo,"
+    ],
+    [
+     "g",
+     "força, vida"
+    ]
+   ]
+  },
+  {
+   "from": 41.033,
+   "to": 42.733,
+   "cy": 1100,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "quero inclusive"
+    ],
+    [
+     "g",
+     "já te agradecer"
+    ]
+   ]
+  },
+  {
+   "from": 42.783,
+   "to": 45.333,
+   "cy": 1100,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "por ter cedido"
+    ],
+    [
+     "g",
+     "o espaço"
+    ]
+   ]
+  },
+  {
+   "from": 45.333,
+   "to": 46.333,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "muito"
+    ],
+    [
+     "g",
+     "obrigado"
+    ]
+   ]
+  },
+  {
+   "from": 46.433,
+   "to": 48.233,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "eu que"
+    ],
+    [
+     "g",
+     "agradeço"
+    ]
+   ]
+  },
+  {
+   "from": 48.333,
+   "to": 50.033,
+   "cy": 1100,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "de coração,"
+    ],
+    [
+     "g",
+     "de verdade"
+    ]
+   ]
+  },
+  {
+   "from": 50.133,
+   "to": 52.433,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "por esse trabalho"
+    ],
+    [
+     "g",
+     "maravilhoso"
+    ]
+   ]
+  },
+  {
+   "from": 52.433,
+   "to": 54.733,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "que vocês fazem com a gente"
+    ],
+    [
+     "g",
+     "há muitos anos"
+    ]
+   ]
+  },
+  {
+   "from": 54.733,
+   "to": 56.333,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "a gente acompanha"
+    ],
+    [
+     "g",
+     "o trabalho de vocês"
+    ]
+   ]
+  },
+  {
+   "from": 56.333,
+   "to": 57.833,
+   "cy": 1100,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e mais"
+    ],
+    [
+     "g",
+     "um, né?"
+    ]
+   ]
+  },
+  {
+   "from": 57.933,
+   "to": 59.533,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "com esse"
+    ],
+    [
+     "g",
+     "sucesso todo"
+    ]
+   ]
+  },
+  {
+   "from": 59.533,
+   "to": 61.033,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "a população"
+    ],
+    [
+     "g",
+     "toda agradece"
+    ]
+   ]
+  },
+  {
+   "from": 61.133,
+   "to": 62.733,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "que venha"
+    ],
+    [
+     "g",
+     "mais e mais"
+    ]
+   ]
+  },
+  {
+   "from": 62.833,
+   "to": 63.983,
+   "cy": 1100,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "graças"
+    ],
+    [
+     "g",
+     "a Deus"
+    ]
+   ]
+  },
+  {
+   "from": 64.117,
+   "to": 65.967,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "conte sempre com"
+    ],
+    [
+     "g",
+     "esse amigo"
+    ]
+   ]
+  },
+  {
+   "from": 65.967,
+   "to": 67.167,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "Sansão"
+    ],
+    [
+     "g",
+     "Pereira"
+    ]
+   ]
+  },
+  {
+   "from": 67.267,
+   "to": 69.117,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "nós enviamos"
+    ],
+    [
+     "g",
+     "recursos públicos"
+    ]
+   ]
+  },
+  {
+   "from": 69.167,
+   "to": 70.967,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "para trazer"
+    ],
+    [
+     "g",
+     "essa estrutura"
+    ]
+   ]
+  },
+  {
+   "from": 71.017,
+   "to": 73.367,
+   "cy": 1400,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "para que esse evento"
+    ],
+    [
+     "g",
+     "acontecesse"
+    ]
+   ]
+  },
+  {
+   "from": 73.467,
+   "to": 74.717,
+   "cy": 1120,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "forte"
+    ],
+    [
+     "g",
+     "abraço"
+    ]
+   ]
+  },
+  {
+   "from": 0.0,
+   "to": 3.0,
+   "cy": 1330,
+   "ready": true,
+   "dark": true,
+   "lines": [
+    [
+     "o",
+     "Virada"
+    ],
+    [
+     "o",
+     "Solidária"
+    ],
+    [
+     "m",
+     "em São Mateus"
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "lufs": -15
+ }
+}
