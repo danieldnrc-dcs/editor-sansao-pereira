@@ -70,3 +70,4 @@
 - virada_feed.py + projeto_virada.json — Virada Solidária São Mateus, feed 75 s (fala do Bispo + líder comunitário, flash de abertura, 42 coberturas)
 - amizade.py — Encontro da Amizade FJU + FTU, stories 53 s 'juntos e misturados' (som ambiente contínuo do evento)
 - saude.py + projeto_saude.json — Encontro do Grupo da Saúde Universal, stories 49 s (fala contínua + 21 coberturas)
+- Saúde v2: trilha 'Sacrifício (Instrumental)' enviada pelo cliente, mixada a -30 LUFS sob a fala (-15)
