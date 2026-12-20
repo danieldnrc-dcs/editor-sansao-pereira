@@ -21,7 +21,7 @@ def lower():
     return shadow(im,14,0.8)
 if 'prep' in sys.argv:
     for i,(n,ss,d) in enumerate(SH):
-        subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-ss',str(ss),'-t',f'{d/2+0.1:.3f}','-i',SRC%n,'-an','-vf',f'setpts=2*PTS,fps=30,scale=1080:1920:flags=lanczos,eq=contrast=1.06:saturation=1.08,format=yuv420p','-t',f'{d:.3f}','-c:v','libx264','-preset','fast','-crf','14',f'vm2/s{i:02d}.mp4'],check=True)
+        subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-ss',str(ss),'-t',f'{d/2+0.1:.3f}','-i',SRC%n,'-an','-vf',f"setpts=2*PTS,fps=30,scale=2160:3840:flags=lanczos,zoompan=z='1+0.09*on/{int(d*30)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1080x1920:fps=30,eq=contrast=1.06:saturation=1.08,format=yuv420p",'-t',f'{d:.3f}','-c:v','libx264','-preset','fast','-crf','14',f'vm2/s{i:02d}.mp4'],check=True)
 # tempos de transicao
 st=[0.0]
 for n,ss,d in SH[:-1]: st.append(st[-1]+d-X)
@@ -40,8 +40,7 @@ for f in range(int(T*30)):
     if t>T-0.9: fr*=1
     p.stdin.write((np.clip(fr,0,1)[...,None]*col).astype(np.uint8).tobytes())
 p.stdin.close(); p.wait()
-cards=[(card([("Domingo dos",58,'SemiBold',W,0),("Herdeiros",150,'Bold',LIME,150),("de Deus",150,'Bold',LIME,140),("Universal Vila Marieta",50,'SemiBold',W,90)],330),0.5,3.9,'t'),
-       (lower(),st[1]+0.5,st[2]+0.1,'l'),
+cards=[(card([("Domingo dos",44,'SemiBold',W,0),("Herdeiros",104,'Bold',LIME,106),("de Deus",104,'Bold',LIME,100),("Universal Vila Marieta",40,'SemiBold',W,70)],840),0.5,3.9,'t'),
        (card([("Universal",58,'SemiBold',W,0),("Vila Marieta",120,'Bold',LIME,120)],1330),st[-1]+0.9,T,'e')]
 args=[]; ch=''
 for i in range(len(SH)): args+=['-i',f'vm2/s{i:02d}.mp4']
