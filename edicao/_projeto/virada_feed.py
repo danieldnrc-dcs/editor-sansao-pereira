@@ -7,8 +7,8 @@ S=[('5876',0.0,12.75,1120,[C(5.1,7.3,"da Unisocial,","da EVG"),C(7.35,8.6,"diver
    ('5876',13.02,34.95,1120,[C(13.05,15.2,"os","voluntários"),C(15.25,17.45,"que estão unidos","em trazer"),C(17.5,19.5,"não somente","uma ceia"),C(19.55,21.0,"não somente o","alimento físico"),C(21.0,22.6,"mas também o","alimento espiritual"),
         C(24.4,26.6,"quem está","tirando pressão"),C(26.7,28.4,"vendo a questão","da glicose"),C(28.4,29.9,"a parte","de saúde"),C(29.9,31.2,"corte de","cabelo"),C(31.25,33.5,"e preparando","alimentação"),C(33.5,34.9,"para aqueles","que necessitam")]),
    ('5876',35.05,41.25,1120,[C(35.1,36.3,"daqui a","pouquinho"),C(36.35,38.4,"uma oração,","uma palavra de fé"),C(38.45,41.2,"para trazer ânimo,","força, vida")]),
-   ('5877',10.2,33.3,1100,[C(10.3,12.0,"quero inclusive","já te agradecer"),C(12.05,14.6,"por ter cedido","o espaço"),C(14.6,15.6,"muito","obrigado"),C(15.7,17.5,"eu que","agradeço"),C(17.6,19.3,"de coração,","de verdade"),C(19.4,21.7,"por esse trabalho","maravilhoso"),
-        C(21.7,24.0,"que vocês fazem com a gente","há muitos anos"),C(24.0,25.6,"a gente acompanha","o trabalho de vocês"),C(25.6,27.1,"e mais","um, né?"),C(27.2,28.8,"com esse","sucesso todo"),C(28.8,30.3,"a população","toda agradece"),C(30.4,32.0,"que venha","mais e mais"),C(32.1,33.25,"graças","a Deus")]),
+   ('5877',10.2,33.57,1100,[C(10.3,12.0,"quero inclusive","já te agradecer"),C(12.05,14.6,"por ter cedido","o espaço"),C(14.6,15.6,"muito","obrigado"),C(15.7,17.5,"eu que","agradeço"),C(17.6,19.3,"de coração,","de verdade"),C(19.4,21.7,"por esse trabalho","maravilhoso"),
+        C(21.7,24.0,"que vocês fazem com a gente","há muitos anos"),C(24.0,25.6,"a gente acompanha","o trabalho de vocês"),C(25.6,27.1,"e mais","um, né?"),C(27.2,28.8,"com esse","sucesso todo"),C(28.8,30.3,"a população","toda agradece"),C(30.4,32.9,"que venha","mais e mais"),C(33.0,33.55,"graças","a Deus")]),
    ('5876',44.2,54.9,1120,[C(44.25,46.1,"conte sempre com","esse amigo"),C(46.1,47.3,"Sansão","Pereira"),C(47.4,49.25,"nós enviamos","recursos públicos"),C(49.3,51.1,"para trazer","essa estrutura"),C(51.15,53.5,"para que esse evento","acontecesse"),C(53.6,54.85,"forte","abraço")])]
 # cobertura em tempo final: (inicio, [(clipe, ss, dur), ...])
 B=[(0.0,[('5819',6.5,.6),('5823',5.5,.6),('5830',2.0,.6),('5921',1.8,.6),('5917',1.0,.6),('5863',1.2,.6),('5857',1.5,.6),('5852',5.5,.6),('5806',2.0,.6),('5923',3.0,.6)]),
@@ -20,7 +20,7 @@ B=[(0.0,[('5819',6.5,.6),('5823',5.5,.6),('5830',2.0,.6),('5921',1.8,.6),('5917'
    (44.9,[('5889',2.0,1.35),('5890',0.8,1.35)]),
    (50.0,[('5893',1.0,1.4),('5894',2.0,1.4),('5913',2.5,1.4),('5911',0.8,1.4)]),
    (57.8,[('5846',1.5,1.4),('5882',1.0,1.4),('5888',1.5,1.4)]),
-   (67.2,[('5822',0.3,1.5),('5807',1.5,1.5),('5845',0.5,1.5),('5808',0.8,1.5)])]
+   (67.47,[('5822',0.3,1.5),('5807',1.5,1.5),('5845',0.5,1.5),('5808',0.8,1.5)])]
 os.makedirs('c30',exist_ok=True)
 t=0; L=open('list_virada.txt','w'); TT=[]; cuts=[]; br=[]
 for at,cl in B:
