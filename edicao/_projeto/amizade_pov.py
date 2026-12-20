@@ -14,7 +14,13 @@ def card(lines,y):
     for txt,sz,w,col,adv in lines: y+=adv; d.text((540,y),txt,font=font(sz,w),fill=col+(255,),anchor='ms')
     return shadow(im,14,0.9)
 T=sum(d for _,_,d in SH); print('total',T)
-card([("POV:",120,'Bold',LIME,0),("você me encontrou no",58,'SemiBold',W,84),("Encontro da Amizade",88,'Bold',W,100)],400).save('ea/p0.png')
+def pov():
+    im=Image.new('RGBA',(1080,1920),(0,0,0,0)); d=ImageDraw.Draw(im); f=font(54,'Bold')
+    p,r="POV: ","você me encontrou"; w0=d.textlength(p,font=f); w1=d.textlength(r,font=f); x=540-(w0+w1)/2
+    d.text((x,300),p,font=f,fill=LIME+(255,),anchor='ls'); d.text((x+w0,300),r,font=f,fill=W+(255,),anchor='ls')
+    d.text((540,366),"no Encontro da Amizade",font=f,fill=W+(255,),anchor='ms')
+    return shadow(im,12,0.9)
+pov().save('ea/p0.png')
 card([("juntos e",130,'Bold',LIME,0),("misturados",130,'Bold',LIME,120)],1380).save('ea/p1.png')
 args=[]; ch=''
 for i,(n,ss,d) in enumerate(SH):
