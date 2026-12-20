@@ -23,6 +23,6 @@ for i,(n,ss,d) in enumerate(SH):
 n=len(SH); ch+=''.join(f'[v{i}][a{i}]' for i in range(n))+f"concat=n={n}:v=1:a=1[vc][ac];"
 E0=T-SH[-1][2]+0.2
 args+=['-loop','1','-t',f'{T:.3f}','-i','ea/p0.png','-loop','1','-t',f'{T:.3f}','-i','ea/p1.png']
-ch+=(f"[{n}:v]format=rgba,fade=t=in:st=0.1:d=0.25:alpha=1,fade=t=out:st=4.4:d=0.4:alpha=1[t0];[{n+1}:v]format=rgba,fade=t=in:st={E0:.3f}:d=0.3:alpha=1[t1];"
-     f"[vc][t0]overlay=0:0:enable='between(t,0.1,4.8)'[x];[x][t1]overlay=0:0:enable='gte(t,{E0:.3f})',fade=t=out:st={T-0.4:.3f}:d=0.4[v];[ac]loudnorm=I=-15:TP=-1.5:LRA=11,afade=t=out:st={T-0.6:.3f}:d=0.6[a]")
+ch+=(f"[{n}:v]format=rgba,fade=t=in:st=0.1:d=0.25:alpha=1[t0];[{n+1}:v]format=rgba,fade=t=in:st={E0:.3f}:d=0.3:alpha=1[t1];"
+     f"[vc][t0]overlay=0:0:enable='gte(t,0.1)'[x];[x][t1]overlay=0:0:enable='gte(t,{E0:.3f})',fade=t=out:st={T-0.4:.3f}:d=0.4[v];[ac]loudnorm=I=-15:TP=-1.5:LRA=11,afade=t=out:st={T-0.6:.3f}:d=0.6[a]")
 subprocess.run(['ffmpeg','-nostdin','-v','error','-y']+args+['-filter_complex',ch,'-map','[v]','-map','[a]','-c:v','libx264','-preset','slow','-crf','18','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart','-t',f'{T:.3f}',OUT],check=True)
