@@ -72,3 +72,4 @@
 - saude.py + projeto_saude.json — Encontro do Grupo da Saúde Universal, stories 49 s (fala contínua + 21 coberturas)
 - Saúde v2: trilha 'Sacrifício (Instrumental)' enviada pelo cliente, mixada a -30 LUFS sob a fala (-15)
 - amizade_pov.py — Encontro da Amizade, vlog POV para feed (áudio original por trecho)
+- projeto_motiv.json — mensagem de segunda-feira (IMG_5551), legendas acima da cabeça

@@ -1,0 +1,267 @@
+{
+ "name": "motiv",
+ "main": "/tmp/claude-0/s/952569266837/scratchpad/mot_dl/IMG_5551.MOV",
+ "fps": "30/1",
+ "sharpen": 0.3,
+ "audio": {
+  "lufs": -15
+ },
+ "titles": [
+  {
+   "from": 0.1,
+   "to": 3.4,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "Olá, segunda-feira,"
+    ],
+    [
+     "g",
+     "graças a Deus!"
+    ]
+   ]
+  },
+  {
+   "from": 3.5,
+   "to": 6.2,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "uma semana"
+    ],
+    [
+     "g",
+     "maravilhosa pra você"
+    ]
+   ]
+  },
+  {
+   "from": 6.2,
+   "to": 8.6,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "correria tremenda,"
+    ],
+    [
+     "g",
+     "Natal, Ano Novo"
+    ]
+   ]
+  },
+  {
+   "from": 8.6,
+   "to": 12.0,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "mas tudo de bom pra você,"
+    ],
+    [
+     "g",
+     "uma ótima semana"
+    ]
+   ]
+  },
+  {
+   "from": 12.1,
+   "to": 15.6,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "de forma que você"
+    ],
+    [
+     "g",
+     "venha alcançar"
+    ]
+   ]
+  },
+  {
+   "from": 15.6,
+   "to": 18.0,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "respostas, resultados,"
+    ],
+    [
+     "g",
+     "realizações"
+    ]
+   ]
+  },
+  {
+   "from": 18.0,
+   "to": 20.2,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "pra você, pra toda"
+    ],
+    [
+     "g",
+     "a sua família"
+    ]
+   ]
+  },
+  {
+   "from": 20.2,
+   "to": 22.0,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "venha ter"
+    ],
+    [
+     "g",
+     "boas notícias"
+    ]
+   ]
+  },
+  {
+   "from": 22.0,
+   "to": 24.3,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "olha o céu aí,"
+    ],
+    [
+     "g",
+     "olha o céu"
+    ]
+   ]
+  },
+  {
+   "from": 24.3,
+   "to": 27.0,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "Deus abençoe"
+    ],
+    [
+     "g",
+     "você"
+    ]
+   ]
+  },
+  {
+   "from": 27.0,
+   "to": 29.6,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "forte abraço desse amigo"
+    ],
+    [
+     "g",
+     "Sansão Pereira"
+    ]
+   ]
+  },
+  {
+   "from": 29.6,
+   "to": 31.5,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "continua contando"
+    ],
+    [
+     "g",
+     "conosco"
+    ]
+   ]
+  },
+  {
+   "from": 31.5,
+   "to": 34.3,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "coisas novas"
+    ],
+    [
+     "g",
+     "e maiores"
+    ]
+   ]
+  },
+  {
+   "from": 34.3,
+   "to": 35.9,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "Deus vai realizar"
+    ],
+    [
+     "g",
+     "na sua vida"
+    ]
+   ]
+  },
+  {
+   "from": 35.9,
+   "to": 38.3,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "na sua casa, na sua família,"
+    ],
+    [
+     "g",
+     "nos seus negócios"
+    ]
+   ]
+  },
+  {
+   "from": 38.3,
+   "to": 41.3,
+   "cy": 570,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "um abraço"
+    ],
+    [
+     "g",
+     "e até lá!"
+    ]
+   ]
+  }
+ ]
+}
