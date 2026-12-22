@@ -75,3 +75,4 @@
 - projeto_motiv.json — mensagem de segunda-feira (IMG_5551), legendas acima da cabeça
 - Saúde feed v3: v1 + trilha a -10 dB (era -14 dB no v2); legenda em edicao/encontro-grupo-da-saude-legenda.txt
 - thumb_saude.py — capa do Encontro do Grupo da Saúde (foto do grupo enviada pelo Daniel)
+- saude_feed.py + projeto_saude2.json — Saúde feed v4: fala + final com aplausos (6013) e foto do grupo (6012); trilha a -10 dB
