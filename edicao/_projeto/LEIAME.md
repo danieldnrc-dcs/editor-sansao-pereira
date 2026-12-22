@@ -74,3 +74,4 @@
 - amizade_pov.py — Encontro da Amizade, vlog POV para feed (áudio original por trecho)
 - projeto_motiv.json — mensagem de segunda-feira (IMG_5551), legendas acima da cabeça
 - Saúde feed v3: v1 + trilha a -10 dB (era -14 dB no v2); legenda em edicao/encontro-grupo-da-saude-legenda.txt
+- thumb_saude.py — capa do Encontro do Grupo da Saúde (foto do grupo enviada pelo Daniel)
