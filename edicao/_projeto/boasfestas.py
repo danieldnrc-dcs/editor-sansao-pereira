@@ -1,7 +1,7 @@
 # Boas festas vertical: IMG_5548 (sem a largada falsa) + emenda IMG_5550, legendas e trilha de piano
 import json,subprocess,re,sys
 S='/tmp/claude-0/s/952569266837/scratchpad'; D=S+'/bf_dl/IMG_%s.MOV'; MUS=S+'/bf_dl/trilha.mp3'
-T0=7.95; A=80.6-T0; B=14.25
+T0=9.30; A=80.6-T0; B=14.25
 SEG=[('5548',T0,A),('5550',0.0,B)]
 args=[]; ch=''
 for i,(n,ss,d) in enumerate(SEG):
@@ -10,7 +10,7 @@ for i,(n,ss,d) in enumerate(SEG):
 ch+='[v0][a0][v1][a1]concat=n=2:v=1:a=1[v][a]'
 subprocess.run(['ffmpeg','-nostdin','-v','error','-y']+args+['-filter_complex',ch,'-map','[v]','-map','[a]','-c:v','prores_ks','-profile:v','2','-c:a','pcm_s16le','montagem_bf.mov'],check=True)
 CY=1330
-C1=[(10.95,14.0,"no período de festas,","Natal"),(14.0,16.0,"uma correria","tremenda"),(16.0,19.0,"vamos esquecer","as coisas negativas"),(19.0,21.6,"as coisas ruins","que aconteceram"),(21.6,23.4,"e vamos pensar","nas coisas boas"),
+C1=[(12.35,14.0,"período de festas,","Natal"),(14.0,16.0,"uma correria","tremenda"),(16.0,19.0,"vamos esquecer","as coisas negativas"),(19.0,21.6,"as coisas ruins","que aconteceram"),(21.6,23.4,"e vamos pensar","nas coisas boas"),
  (23.4,25.9,"vamos ter fé,","vamos crer"),(25.9,29.1,"que o poder de Deus","vai se materializar"),(29.1,31.8,"na sua vida, na sua casa,","na sua família"),(31.8,33.4,"","nos seus negócios"),
  (33.6,36.5,"para isso há necessidade","que você se volte"),(36.5,38.2,"para Ele, que você","busque a Ele"),(38.3,40.2,"mas olha,","boas festas pra você"),(40.2,41.9,"pra toda","a sua família"),
  (41.9,44.2,"muita saúde,","muita paz"),(44.2,46.6,"muito sucesso,","muita prosperidade"),(46.6,49.8,"que a bênção e","o poder de Deus"),(49.8,51.7,"estejam","no seu lar"),(51.7,55.5,"e aonde quer que você coloque","a planta dos pés ou as mãos"),
