@@ -77,3 +77,4 @@
 - thumb_saude.py — capa do Encontro do Grupo da Saúde (foto do grupo enviada pelo Daniel)
 - saude_feed.py + projeto_saude2.json — Saúde feed v4: fala + final com aplausos (6013) e foto do grupo (6012); trilha a -10 dB
 - vm3.py — Herdeiros de Deus (Vila Marieta) feed cinemático: trechos do áudio do culto + legendas + 28 planos em câmera lenta
+- boasfestas.py + projeto_bf.json — Boas Festas vertical: IMG_5548 (sem a largada falsa) + emenda IMG_5550, legendas na cintura, trilha de piano a -27 LUFS

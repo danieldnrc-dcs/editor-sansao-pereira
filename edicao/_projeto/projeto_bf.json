@@ -1,0 +1,556 @@
+{
+ "name": "bf",
+ "main": "montagem_bf.mov",
+ "fps": "30/1",
+ "sharpen": 0.3,
+ "titles": [
+  {
+   "from": 3.0,
+   "to": 6.05,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "no período de festas,"
+    ],
+    [
+     "g",
+     "Natal"
+    ]
+   ]
+  },
+  {
+   "from": 6.05,
+   "to": 8.05,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "uma correria"
+    ],
+    [
+     "g",
+     "tremenda"
+    ]
+   ]
+  },
+  {
+   "from": 8.05,
+   "to": 11.05,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "vamos esquecer"
+    ],
+    [
+     "g",
+     "as coisas negativas"
+    ]
+   ]
+  },
+  {
+   "from": 11.05,
+   "to": 13.65,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "as coisas ruins"
+    ],
+    [
+     "g",
+     "que aconteceram"
+    ]
+   ]
+  },
+  {
+   "from": 13.65,
+   "to": 15.45,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e vamos pensar"
+    ],
+    [
+     "g",
+     "nas coisas boas"
+    ]
+   ]
+  },
+  {
+   "from": 15.45,
+   "to": 17.95,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "vamos ter fé,"
+    ],
+    [
+     "g",
+     "vamos crer"
+    ]
+   ]
+  },
+  {
+   "from": 17.95,
+   "to": 21.15,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "que o poder de Deus"
+    ],
+    [
+     "g",
+     "vai se materializar"
+    ]
+   ]
+  },
+  {
+   "from": 21.15,
+   "to": 23.85,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "na sua vida, na sua casa,"
+    ],
+    [
+     "g",
+     "na sua família"
+    ]
+   ]
+  },
+  {
+   "from": 23.85,
+   "to": 25.45,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "g",
+     "nos seus negócios"
+    ]
+   ]
+  },
+  {
+   "from": 25.65,
+   "to": 28.55,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "para isso há necessidade"
+    ],
+    [
+     "g",
+     "que você se volte"
+    ]
+   ]
+  },
+  {
+   "from": 28.55,
+   "to": 30.25,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "para Ele, que você"
+    ],
+    [
+     "g",
+     "busque a Ele"
+    ]
+   ]
+  },
+  {
+   "from": 30.35,
+   "to": 32.25,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "mas olha,"
+    ],
+    [
+     "g",
+     "boas festas pra você"
+    ]
+   ]
+  },
+  {
+   "from": 32.25,
+   "to": 33.95,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "pra toda"
+    ],
+    [
+     "g",
+     "a sua família"
+    ]
+   ]
+  },
+  {
+   "from": 33.95,
+   "to": 36.25,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "muita saúde,"
+    ],
+    [
+     "g",
+     "muita paz"
+    ]
+   ]
+  },
+  {
+   "from": 36.25,
+   "to": 38.65,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "muito sucesso,"
+    ],
+    [
+     "g",
+     "muita prosperidade"
+    ]
+   ]
+  },
+  {
+   "from": 38.65,
+   "to": 41.85,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "que a bênção e"
+    ],
+    [
+     "g",
+     "o poder de Deus"
+    ]
+   ]
+  },
+  {
+   "from": 41.85,
+   "to": 43.75,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "estejam"
+    ],
+    [
+     "g",
+     "no seu lar"
+    ]
+   ]
+  },
+  {
+   "from": 43.75,
+   "to": 47.55,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e aonde quer que você coloque"
+    ],
+    [
+     "g",
+     "a planta dos pés ou as mãos"
+    ]
+   ]
+  },
+  {
+   "from": 47.65,
+   "to": 50.05,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "boas festas,"
+    ],
+    [
+     "g",
+     "um forte abraço"
+    ]
+   ]
+  },
+  {
+   "from": 50.05,
+   "to": 51.75,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "desse seu amigo"
+    ],
+    [
+     "g",
+     "Sansão Pereira"
+    ]
+   ]
+  },
+  {
+   "from": 51.85,
+   "to": 54.65,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "um forte abraço da minha esposa"
+    ],
+    [
+     "g",
+     "Helena Pereira"
+    ]
+   ]
+  },
+  {
+   "from": 54.65,
+   "to": 55.85,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "g",
+     "tudo de bom pra vocês"
+    ]
+   ]
+  },
+  {
+   "from": 55.85,
+   "to": 58.15,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e continua"
+    ],
+    [
+     "g",
+     "contando conosco"
+    ]
+   ]
+  },
+  {
+   "from": 58.15,
+   "to": 61.65,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "com esse amigo,"
+    ],
+    [
+     "g",
+     "vereador Sansão Pereira"
+    ]
+   ]
+  },
+  {
+   "from": 61.75,
+   "to": 64.25,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "nem tudo a gente"
+    ],
+    [
+     "g",
+     "consegue fazer"
+    ]
+   ]
+  },
+  {
+   "from": 64.25,
+   "to": 66.95,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "mas estamos aqui"
+    ],
+    [
+     "g",
+     "pra lutar, se esforçar"
+    ]
+   ]
+  },
+  {
+   "from": 66.95,
+   "to": 69.25,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "em favor da"
+    ],
+    [
+     "g",
+     "nossa cidade"
+    ]
+   ]
+  },
+  {
+   "from": 69.25,
+   "to": 72.55,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "em favor da sua vida,"
+    ],
+    [
+     "g",
+     "da sua família"
+    ]
+   ]
+  },
+  {
+   "from": 72.7,
+   "to": 75.05,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "aquilo que estava dando errado"
+    ],
+    [
+     "g",
+     "na sua vida"
+    ]
+   ]
+  },
+  {
+   "from": 75.05,
+   "to": 77.25,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "creia que neste ano de"
+    ],
+    [
+     "g",
+     "2027"
+    ]
+   ]
+  },
+  {
+   "from": 77.25,
+   "to": 79.75,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "g",
+     "tudo vai se resolver"
+    ]
+   ]
+  },
+  {
+   "from": 79.75,
+   "to": 81.85,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "g",
+     "tenha fé"
+    ]
+   ]
+  },
+  {
+   "from": 81.85,
+   "to": 83.85,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "essa é a"
+    ],
+    [
+     "g",
+     "certeza absoluta"
+    ]
+   ]
+  },
+  {
+   "from": 83.85,
+   "to": 86.75,
+   "cy": 1330,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "você não está só,"
+    ],
+    [
+     "g",
+     "Deus é com você"
+    ]
+   ]
+  },
+  {
+   "from": 0.0,
+   "to": 3.0,
+   "cy": 1330,
+   "ready": true,
+   "dark": true,
+   "lines": [
+    [
+     "o",
+     "Boas"
+    ],
+    [
+     "o",
+     "Festas!"
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "lufs": -15
+ }
+}
