@@ -3,6 +3,56 @@
  "main": "montagem_bf.mov",
  "fps": "30/1",
  "sharpen": 0.3,
+ "broll": [
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/bf2_dl/IMG_4538.MOV",
+   "ss": 1.0,
+   "at": 3.044,
+   "dur": 5.5
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/bf2_dl/IMG_4539.MOV",
+   "ss": 0.3,
+   "at": 19.498,
+   "dur": 5.5
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/bf2_dl/IMG_4540.MOV",
+   "ss": 0.3,
+   "at": 32.888,
+   "dur": 4.5
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/bf2_dl/IMG_4541.MOV",
+   "ss": 0.3,
+   "at": 43.751,
+   "dur": 5.7
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/bf2_dl/IMG_4542.MOV",
+   "ss": 1.5,
+   "at": 56.425,
+   "dur": 6.0
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/bf2_dl/IMG_4542.MOV",
+   "ss": 11.0,
+   "at": 65.925,
+   "dur": 5.2
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/bf2_dl/IMG_4543.MOV",
+   "ss": 2.0,
+   "at": 73.737,
+   "dur": 5.0
+  },
+  {
+   "file": "/tmp/claude-0/s/952569266837/scratchpad/bf2_dl/IMG_4543.MOV",
+   "ss": 10.0,
+   "at": 81.737,
+   "dur": 3.4
+  }
+ ],
  "titles": [
   {
    "from": 3.05,

@@ -21,4 +21,8 @@ C2=[(0.05,2.4,"aquilo que estava dando errado","na sua vida"),(2.4,4.6,"creia qu
 def C(a,b,s,g): return {"from":round(a,2),"to":round(b,2),"cy":CY,"step":0.1,"lines":([["s",s]] if s else [])+[["g",g]]}
 TT=[C(a-T0,b-T0,s,g) for a,b,s,g in C1]+[C(a+A,b+A,s,g) for a,b,s,g in C2]
 TT.append({"from":0.0,"to":3.0,"cy":1330,"ready":True,"dark":True,"lines":[["o","Boas"],["o","Festas!"]]})
-json.dump({"name":"bf","main":"montagem_bf.mov","fps":"30/1","sharpen":0.3,"titles":TT,"audio":{"lufs":-15}},open('projeto_bf.json','w'),ensure_ascii=False,indent=1)
+# segundo celular (IMG_45xx), sincronizado por correlacao de audio: (clipe, inicio do clipe na tomada principal, trecho do clipe usado)
+D2=S+'/bf2_dl/IMG_%s.MOV'
+ANG=[('4538',11.344,1.0,5.5,0),('4539',28.498,0.3,5.5,0),('4540',41.888,0.3,4.5,0),('4541',52.751,0.3,5.7,0),('4542',64.225,1.5,6.0,0),('4542',64.225,11.0,5.2,0),('4543',0.437,2.0,5.0,1),('4543',0.437,10.0,3.4,1)]
+BR=[{"file":D2%n,"ss":ss,"at":round((off+ss-T0) if not e else (A+off+ss),3),"dur":du} for n,off,ss,du,e in ANG]
+json.dump({"name":"bf","main":"montagem_bf.mov","fps":"30/1","sharpen":0.3,"broll":BR,"titles":TT,"audio":{"lufs":-15}},open('projeto_bf.json','w'),ensure_ascii=False,indent=1)
