@@ -1,0 +1,612 @@
+{
+ "name": "conv2712",
+ "main": "/tmp/claude-0/s/952569266837/scratchpad/novo_dl/novo.mov",
+ "fps": "30/1",
+ "sharpen": 0.3,
+ "titles": [
+  {
+   "from": 3.0,
+   "to": 4.8,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "que dia"
+    ],
+    [
+     "g",
+     "lindo, né?"
+    ]
+   ]
+  },
+  {
+   "from": 4.9,
+   "to": 7.9,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "eu quero te fazer"
+    ],
+    [
+     "g",
+     "um convite"
+    ]
+   ]
+  },
+  {
+   "from": 7.9,
+   "to": 9.3,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "g",
+     "todo especial"
+    ]
+   ]
+  },
+  {
+   "from": 9.3,
+   "to": 11.4,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "este último"
+    ],
+    [
+     "g",
+     "domingo do ano"
+    ]
+   ]
+  },
+  {
+   "from": 11.4,
+   "to": 14.2,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "dia"
+    ],
+    [
+     "g",
+     "27 de dezembro"
+    ]
+   ]
+  },
+  {
+   "from": 14.2,
+   "to": 15.9,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "eu quero me encontrar"
+    ],
+    [
+     "g",
+     "com você"
+    ]
+   ]
+  },
+  {
+   "from": 16.4,
+   "to": 18.2,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "isso mesmo, no"
+    ],
+    [
+     "g",
+     "Templo de Salomão"
+    ]
+   ]
+  },
+  {
+   "from": 18.2,
+   "to": 20.4,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "às"
+    ],
+    [
+     "g",
+     "8h30 da manhã"
+    ]
+   ]
+  },
+  {
+   "from": 20.5,
+   "to": 23.0,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "ali na"
+    ],
+    [
+     "g",
+     "esplanada do Templo"
+    ]
+   ]
+  },
+  {
+   "from": 23.0,
+   "to": 24.4,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "g",
+     "para te receber"
+    ]
+   ]
+  },
+  {
+   "from": 24.4,
+   "to": 26.4,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "inclusive,"
+    ],
+    [
+     "g",
+     "eu quero te ouvir"
+    ]
+   ]
+  },
+  {
+   "from": 26.4,
+   "to": 29.3,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "a respeito dos seus projetos,"
+    ],
+    [
+     "g",
+     "dos seus propósitos"
+    ]
+   ]
+  },
+  {
+   "from": 29.9,
+   "to": 33.6,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "mas eu também quero apresentá-lo"
+    ],
+    [
+     "g",
+     "ao Pai Nosso"
+    ]
+   ]
+  },
+  {
+   "from": 33.6,
+   "to": 37.2,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "todos os seus projetos,"
+    ],
+    [
+     "g",
+     "a sua vida, a sua família"
+    ]
+   ]
+  },
+  {
+   "from": 37.3,
+   "to": 39.0,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "por isso,"
+    ],
+    [
+     "g",
+     "não vá sozinho"
+    ]
+   ]
+  },
+  {
+   "from": 39.0,
+   "to": 41.5,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "leve seus familiares,"
+    ],
+    [
+     "g",
+     "seus associados"
+    ]
+   ]
+  },
+  {
+   "from": 41.5,
+   "to": 43.5,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "leve"
+    ],
+    [
+     "g",
+     "seus amigos"
+    ]
+   ]
+  },
+  {
+   "from": 43.9,
+   "to": 47.5,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "porque vai ser um dia"
+    ],
+    [
+     "g",
+     "inesquecível"
+    ]
+   ]
+  },
+  {
+   "from": 47.9,
+   "to": 50.4,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "o último"
+    ],
+    [
+     "g",
+     "domingo do ano"
+    ]
+   ]
+  },
+  {
+   "from": 50.6,
+   "to": 53.9,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "se você tem vivido"
+    ],
+    [
+     "g",
+     "coisas negativas"
+    ]
+   ]
+  },
+  {
+   "from": 53.9,
+   "to": 55.7,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "g",
+     "coisas ruins"
+    ]
+   ]
+  },
+  {
+   "from": 55.8,
+   "to": 58.3,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "escreva tudo de negativo"
+    ],
+    [
+     "g",
+     "que você tem vivido"
+    ]
+   ]
+  },
+  {
+   "from": 58.3,
+   "to": 60.2,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "que já viveu,"
+    ],
+    [
+     "g",
+     "que está vivendo"
+    ]
+   ]
+  },
+  {
+   "from": 60.2,
+   "to": 62.6,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "para que isso"
+    ],
+    [
+     "g",
+     "venha a passar"
+    ]
+   ]
+  },
+  {
+   "from": 62.6,
+   "to": 65.8,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "e você não viva em 2027"
+    ],
+    [
+     "g",
+     "esses problemas"
+    ]
+   ]
+  },
+  {
+   "from": 65.8,
+   "to": 68.2,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "mas que você tenha"
+    ],
+    [
+     "g",
+     "a solução"
+    ]
+   ]
+  },
+  {
+   "from": 68.2,
+   "to": 71.2,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "paz, saúde,"
+    ],
+    [
+     "g",
+     "ânimo, força"
+    ]
+   ]
+  },
+  {
+   "from": 71.2,
+   "to": 73.5,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "estratégia, direção,"
+    ],
+    [
+     "g",
+     "sabedoria"
+    ]
+   ]
+  },
+  {
+   "from": 73.5,
+   "to": 77.3,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "o que estava dando errado"
+    ],
+    [
+     "g",
+     "venha a dar certo"
+    ]
+   ]
+  },
+  {
+   "from": 77.3,
+   "to": 78.9,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "a porta que estava fechada"
+    ],
+    [
+     "g",
+     "abre"
+    ]
+   ]
+  },
+  {
+   "from": 78.9,
+   "to": 82.0,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "mas para isso precisamos"
+    ],
+    [
+     "g",
+     "contar com Ele"
+    ]
+   ]
+  },
+  {
+   "from": 82.0,
+   "to": 84.1,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "contar com o"
+    ],
+    [
+     "g",
+     "Pai maior"
+    ]
+   ]
+  },
+  {
+   "from": 84.1,
+   "to": 87.2,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "contar com Deus,"
+    ],
+    [
+     "g",
+     "com o Senhor Jesus"
+    ]
+   ]
+  },
+  {
+   "from": 87.3,
+   "to": 89.2,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "então"
+    ],
+    [
+     "g",
+     "espero por você"
+    ]
+   ]
+  },
+  {
+   "from": 89.2,
+   "to": 92.0,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "quero fazer uma reunião"
+    ],
+    [
+     "g",
+     "toda especial com você"
+    ]
+   ]
+  },
+  {
+   "from": 92.0,
+   "to": 93.4,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "g",
+     "a última do ano"
+    ]
+   ]
+  },
+  {
+   "from": 93.4,
+   "to": 95.5,
+   "cy": 235,
+   "step": 0.1,
+   "lines": [
+    [
+     "s",
+     "forte abraço"
+    ],
+    [
+     "g",
+     "e até amanhã!"
+    ]
+   ]
+  },
+  {
+   "from": 0.0,
+   "to": 3.0,
+   "cy": 1500,
+   "ready": true,
+   "dark": true,
+   "lines": [
+    [
+     "m",
+     "convite especial"
+    ],
+    [
+     "o",
+     "Último domingo"
+    ],
+    [
+     "o",
+     "do ano"
+    ],
+    [
+     "m",
+     "27/12 · 8h30 · Templo de Salomão"
+    ]
+   ]
+  }
+ ],
+ "audio": {
+  "lufs": -15
+ }
+}
