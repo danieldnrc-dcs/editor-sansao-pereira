@@ -80,3 +80,4 @@
 - boasfestas.py + projeto_bf.json — Boas Festas vertical: IMG_5548 (sem a largada falsa) + emenda IMG_5550, legendas na cintura, trilha de piano a -27 LUFS
 - Boas Festas v3: segundo celular (IMG_4538–4543) como segundo ângulo, sincronizado por correlação de áudio com a tomada principal
 - convite_2712.py + projeto_conv2712.json — convite do último domingo do ano (27/12, Templo de Salomão), legendas acima da cabeça
+- vm3_semtitulo.py — Herdeiros de Deus feed v2: igual ao vm3.py, sem o título de abertura
