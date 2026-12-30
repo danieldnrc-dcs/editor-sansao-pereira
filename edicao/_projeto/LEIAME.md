@@ -82,3 +82,4 @@
 - convite_2712.py + projeto_conv2712.json — convite do último domingo do ano (27/12, Templo de Salomão), legendas acima da cabeça
 - vm3_semtitulo.py — Herdeiros de Deus feed v2: igual ao vm3.py, sem o título de abertura
 - vm4.py — Herdeiros de Deus feed v3: sem título, sem as imagens do pão e sem a frase da Fogueira Santa
+- permanecer.py — "Permanecer": montagem rápida dele servindo, título fixo; rascunho sem trilha (falta a música e a pasta do Mac)
