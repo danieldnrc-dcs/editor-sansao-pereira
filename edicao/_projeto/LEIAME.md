@@ -84,3 +84,4 @@
 - vm4.py — Herdeiros de Deus feed v3: sem título, sem as imagens do pão e sem a frase da Fogueira Santa
 - permanecer.py — "Permanecer" v1: montagem aleatória e rápida (um corte por batida), trilha "Sacrifício" no 2º refrão, título em 2 linhas no topo
 - permanecer2.py + estab.py — "Permanecer" v2 (1 min): trechos mais firmes de cada clipe, planos de 2-3 batidas, câmera lenta leve, transição de luz em alguns cortes, sem a Copa
+- permanecer3.py + rostos.py + enquadra.py (+ permanecer3_planos.json / permanecer3_enq.json) — "Permanecer" v3: título na altura do peito (YB=1220), enquadramento de cada plano por detecção de rosto (mediapipe), sem fotos no meio, trechos da entrega de presentes com o rosto dele visível
