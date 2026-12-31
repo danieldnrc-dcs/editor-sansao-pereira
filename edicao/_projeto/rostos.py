@@ -5,6 +5,7 @@ import mediapipe as mp
 from concurrent.futures import ThreadPoolExecutor
 S='/tmp/claude-0/s/952569266837/scratchpad'
 P={'pn':S+'/perm_dl/%s','vm':S+'/vm2_dl/BM5B%s.MP4','vs':S+'/vs_dl/IMG_%s.MOV','v2':S+'/vs_dl2/IMG_%s.MOV','d2':S+'/drive2/IMG_%s.MOV','d3':S+'/drive3/IMG_%s.MOV','ea':S+'/ea_dl/IMG_%s.MOV','es':S+'/es_dl/IMG_%s.MOV','bf':S+'/bf2_dl/IMG_%s.MOV'}
+P['up']=S+'/perm_up/%s'
 EST={(r['k'],r['n'],r['ss']):r for r in json.load(open(S+'/perm4/estab.json'))}
 SH=json.load(open(S+'/perm6/planos.json'))   # [k,n,ss,forcado]
 def frames(s):

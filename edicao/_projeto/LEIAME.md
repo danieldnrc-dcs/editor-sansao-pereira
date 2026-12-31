@@ -85,3 +85,4 @@
 - permanecer.py — "Permanecer" v1: montagem aleatória e rápida (um corte por batida), trilha "Sacrifício" no 2º refrão, título em 2 linhas no topo
 - permanecer2.py + estab.py — "Permanecer" v2 (1 min): trechos mais firmes de cada clipe, planos de 2-3 batidas, câmera lenta leve, transição de luz em alguns cortes, sem a Copa
 - permanecer3.py + rostos.py + enquadra.py (+ permanecer3_planos.json / permanecer3_enq.json) — "Permanecer" v3: título na altura do peito (YB=1220), enquadramento de cada plano por detecção de rosto (mediapipe), sem fotos no meio, trechos da entrega de presentes com o rosto dele visível
+- permanecer4.py (+ permanecer4_planos/enq/grupos.json, estab2.py) — "Permanecer" v4: 52 planos, cada clipe usado uma única vez, 12 eventos (igreja, presentes, FJU/dominó, Encontro da Amizade, Virada Solidária, Saúde, esposa no Templo, Natal Solidário, Itaim Paulista, Telecentro, Iasme, CPI); sem Copa
