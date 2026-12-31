@@ -87,3 +87,6 @@
 - permanecer3.py + rostos.py + enquadra.py (+ permanecer3_planos.json / permanecer3_enq.json) — "Permanecer" v3: título na altura do peito (YB=1220), enquadramento de cada plano por detecção de rosto (mediapipe), sem fotos no meio, trechos da entrega de presentes com o rosto dele visível
 - permanecer4.py (+ permanecer4_planos/enq/grupos.json, estab2.py) — "Permanecer" v4: 52 planos, cada clipe usado uma única vez, 12 eventos (igreja, presentes, FJU/dominó, Encontro da Amizade, Virada Solidária, Saúde, esposa no Templo, Natal Solidário, Itaim Paulista, Telecentro, Iasme, CPI); sem Copa
 - permanecer5.py (+ permanecer5_planos/enq/grupos.json) — "Permanecer" v5: sem Natal Solidário, Telecentro e dominó; 43 planos, cada clipe uma vez
+
+# Virada da Honra (mensagem de 31/12 no Templo de Salomão)
+- virada_honra.py + projeto_viradahonra.json — selfie corrida sem os 8,7 s iniciais sem fala; legendas no alto (cy 330), acima da cabeça e da placa; topo escurecido em degradê (n2/grad.png) para contraste; título nos 3 s iniciais → edicao/virada-da-honra-convite-v1(.mp4/-celular)
